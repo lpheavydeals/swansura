@@ -19,3 +19,7 @@ Forms were opened but never submitted (contact, sign-up, draw, back-in-stock); n
 
 Not confirmed today: phone Beauty Advisor flow and phone Load more (Shopify/Cloudflare blocked the test browser, 403).
 Script: `tools/qa/live_uat.js <width> <outdir>`.
+
+## Re-run 4 Dec 2026 (iPhone 13)
+Phone Beauty Advisor (opens, haircare flow → products, Add → bag, typed question) and phone 'Load more' (24 → 48) now PASS, 0 JS errors.
+Fragrance page type filter after the clean-up: For him / Unisex / For her / Deodorants only (no Serums / Moisturisers / More).
