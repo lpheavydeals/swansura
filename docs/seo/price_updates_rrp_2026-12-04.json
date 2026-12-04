@@ -1,0 +1,981 @@
+{
+ "date": "2026-12-04",
+ "source": "client sheet 'Swansura_Fragrance_Data-Final.xlsx' (Final RRP column Q; Minimum RRP column P; sheet kept out of the repo)",
+ "written": [
+  {
+   "vid": 63257680118147,
+   "pid": 16431529984387,
+   "title": "Roberto Cavalli Uomo Eau de Toilette 100ml",
+   "option": "Default Title",
+   "before": 41.99,
+   "after": 35.99,
+   "min_rrp": 35.34,
+   "sheet_name": "Roberto Cavalli Uomo Men'S EDT 100ml"
+  },
+  {
+   "vid": 63200357876099,
+   "pid": 16421469716867,
+   "title": "Mercedes-Benz Intense Eau de Toilette 120ml",
+   "option": "Default Title",
+   "before": 39.99,
+   "after": 39.42,
+   "min_rrp": 39.42,
+   "sheet_name": "Mercedes Benz Intense Eau de Toilette (EDT) 120ml – Men's Fragrance"
+  },
+  {
+   "vid": 63200350896515,
+   "pid": 16421465653635,
+   "title": "Fomo Gary's Den le Parfum 100ml",
+   "option": "Default Title",
+   "before": 35.99,
+   "after": 35.82,
+   "min_rrp": 35.82,
+   "sheet_name": "Fomo Gary's Den le Parfum 100ml – Unisex Fragrance"
+  },
+  {
+   "vid": 63254828122499,
+   "pid": 16431133655427,
+   "title": "Issey Miyake L'Eau d'Issey Pour Homme Wood & Wood Eau de Parfum Intense",
+   "option": "50ml",
+   "before": 35.99,
+   "after": 36.99,
+   "min_rrp": 34.44,
+   "sheet_name": "Issey Miyake L'Eau D'Issey Pour Homme Wood&Wood Men'S EDP Intense 50ml"
+  },
+  {
+   "vid": 62731072110979,
+   "pid": 16359643513219,
+   "title": "Joop! Homme Eau de Toilette 200ml – Men’s Warm Spicy Long lasting Fragrance",
+   "option": "Default Title",
+   "before": 34.99,
+   "after": 33.99,
+   "min_rrp": 32.94,
+   "sheet_name": "Joop! Homme Eau de Toilette 200ml – Men’s Warm Spicy Long lasting Fragrance"
+  },
+  {
+   "vid": 62750269440387,
+   "pid": 16367165276547,
+   "title": "Azzaro Chrome Legend Eau de Toilette 125ml – Men’s Fresh Aromatic Fragrance",
+   "option": "Default Title",
+   "before": 33.99,
+   "after": 32.99,
+   "min_rrp": 31.74,
+   "sheet_name": "Azzaro Chrome Legend Eau de Toilette 125ml – Men’s Fresh Aromatic Fragrance"
+  },
+  {
+   "vid": 62763459346819,
+   "pid": 16372985856387,
+   "title": "Calvin Klein Women’s Miniature Fragrance Set 4x15ml – Obsession, Eternity & CK One",
+   "option": "Default Title",
+   "before": 33.99,
+   "after": 32.99,
+   "min_rrp": 31.74,
+   "sheet_name": "Calvin Klein Women’s Miniature Fragrance Set 4x15ml – Obsession, Eternity & CK One"
+  },
+  {
+   "vid": 62817677476227,
+   "pid": 16383666651523,
+   "title": "Escada Magnetic Dream Eau de Parfum 75ml – Women’s Fruity Floral Fragrance",
+   "option": "Default Title",
+   "before": 32.99,
+   "after": 30.99,
+   "min_rrp": 30.54,
+   "sheet_name": "Escada Magnetic Dream Eau de Parfum 75ml – Women’s Fruity Floral Fragrance"
+  },
+  {
+   "vid": 62805399110019,
+   "pid": 16381144203651,
+   "title": "Etienne Aigner First Class Explorer Eau de Toilette 100ml – Men’s Woody Aromatic Fragrance",
+   "option": "Default Title",
+   "before": 32.99,
+   "after": 31.99,
+   "min_rrp": 31.14,
+   "sheet_name": "Etienne Aigner First Class Explorer Eau de Toilette 100ml – Men’s Woody Aromatic Fragrance"
+  },
+  {
+   "vid": 62737603461507,
+   "pid": 16362307158403,
+   "title": "John Varvatos Artisan Eau de Toilette 75ml – Men’s Citrus Woody Long lasting Fragrance",
+   "option": "Default Title",
+   "before": 32.99,
+   "after": 31.99,
+   "min_rrp": 30.66,
+   "sheet_name": "John Varvatos Artisan Eau de Toilette 75ml – Men’s Citrus Woody Long lasting Fragrance"
+  },
+  {
+   "vid": 62729893872003,
+   "pid": 16359228866947,
+   "title": "Joop! Homme Le Parfum 75ml – Men’s Warm Spicy Amber Long lasting Fragrance",
+   "option": "Default Title",
+   "before": 32.99,
+   "after": 28.99,
+   "min_rrp": 28.14,
+   "sheet_name": "Joop! Homme Le Parfum 75ml – Men’s Warm Spicy Amber Long lasting Fragrance"
+  },
+  {
+   "vid": 63254876946819,
+   "pid": 16431139193219,
+   "title": "Lalique Amethyst Éclat Eau de Parfum 100ml",
+   "option": "Default Title",
+   "before": 32.99,
+   "after": 30.99,
+   "min_rrp": 30.66,
+   "sheet_name": "Lalique Amethyst Eclat 100ml EDP"
+  },
+  {
+   "vid": 63254889922947,
+   "pid": 16431141683587,
+   "title": "Lalique Satine Eau de Parfum 100ml",
+   "option": "Default Title",
+   "before": 32.99,
+   "after": 31.99,
+   "min_rrp": 31.26,
+   "sheet_name": "Lalique Satine 100ml EDP"
+  },
+  {
+   "vid": 63254889955715,
+   "pid": 16431141716355,
+   "title": "Lalique White Eau de Toilette 125ml",
+   "option": "Default Title",
+   "before": 32.99,
+   "after": 30.99,
+   "min_rrp": 30.66,
+   "sheet_name": "Lalique White EDT 125ml"
+  },
+  {
+   "vid": 63258917568899,
+   "pid": 16431676424579,
+   "title": "Salvatore Ferragamo Pour Femme Eau de Parfum 100ml",
+   "option": "Default Title",
+   "before": 32.99,
+   "after": 30.99,
+   "min_rrp": 30.54,
+   "sheet_name": "Salvatore Ferragamo Pour Femme EDP 100ml"
+  },
+  {
+   "vid": 62749724115331,
+   "pid": 16367082897795,
+   "title": "Bentley For Men Absolute Eau de Parfum 100ml – Men’s Woody Spicy Fragrance",
+   "option": "Default Title",
+   "before": 31.99,
+   "after": 29.99,
+   "min_rrp": 29.34,
+   "sheet_name": "Bentley For Men Absolute Eau de Parfum 100ml – Men’s Woody Spicy Fragrance"
+  },
+  {
+   "vid": 62749950345603,
+   "pid": 16367155839363,
+   "title": "Bentley Momentum Unlimited Eau de Toilette 100ml – Men’s Fresh Woody Aromatic Fragrance",
+   "option": "Default Title",
+   "before": 31.99,
+   "after": 30.99,
+   "min_rrp": 29.94,
+   "sheet_name": "Bentley Momentum Unlimited Eau de Toilette 100ml – Men’s Fresh Woody Aromatic Fragrance"
+  },
+  {
+   "vid": 62791829913987,
+   "pid": 16375981343107,
+   "title": "Elie Saab Elixir Eau de Parfum 50ml – Women’s Floral Amber Fragrance",
+   "option": "Default Title",
+   "before": 31.99,
+   "after": 30.99,
+   "min_rrp": 29.94,
+   "sheet_name": "Elie Saab Elixir Eau de Parfum 50ml – Women’s Floral Amber Fragrance"
+  },
+  {
+   "vid": 62818603925891,
+   "pid": 16383899664771,
+   "title": "Kenneth Cole Moonlight Blue Eau de Toilette 100ml – Men’s Fresh Woody Fragrance",
+   "option": "Default Title",
+   "before": 31.99,
+   "after": 30.99,
+   "min_rrp": 30.06,
+   "sheet_name": "Kenneth Cole Moonlight Blue Eau de Toilette 100ml – Men’s Fresh Woody Fragrance"
+  },
+  {
+   "vid": 63200332710275,
+   "pid": 16421454840195,
+   "title": "Guess Seductive Homme Noir Gift Set 100ml + 170g",
+   "option": "Default Title",
+   "before": 33.99,
+   "after": 34.99,
+   "min_rrp": 33.54,
+   "sheet_name": "Guess Seductive Homme Noir Set + Sg + + Pouch 100ml + 170g – Men's Fragrance Gift Set"
+  },
+  {
+   "vid": 63254876553603,
+   "pid": 16431139094915,
+   "title": "Lalique Amethyst Eau de Parfum 100ml",
+   "option": "Default Title",
+   "before": 31.99,
+   "after": 30.99,
+   "min_rrp": 29.34,
+   "sheet_name": "Lalique Amethyst Women'S 100ml EDP"
+  },
+  {
+   "vid": 63254889890179,
+   "pid": 16431141650819,
+   "title": "Lalique Perles Eau de Parfum 100ml",
+   "option": "Default Title",
+   "before": 31.99,
+   "after": 30.99,
+   "min_rrp": 29.34,
+   "sheet_name": "Lalique Perles 100ml EDP"
+  },
+  {
+   "vid": 62749941105027,
+   "pid": 16367151972739,
+   "title": "Bentley Infinite Eau de Toilette 100ml – Men’s Fresh Woody Aromatic Fragrance",
+   "option": "Default Title",
+   "before": 30.99,
+   "after": 29.99,
+   "min_rrp": 28.26,
+   "sheet_name": "Bentley Infinite Eau de Toilette 100ml – Men’s Fresh Woody Aromatic Fragrance"
+  },
+  {
+   "vid": 62822296715651,
+   "pid": 16385228079491,
+   "title": "Trussardi Pure Jasmine Lifestyle Mini Gift Set – Eau de Parfum 60ml + 10ml + 7ml",
+   "option": "Default Title",
+   "before": 29.99,
+   "after": 27.99,
+   "min_rrp": 26.94,
+   "sheet_name": "Trussardi Pure Jasmine Lifestyle Mini Gift Set – Eau de Parfum 60ml + 10ml + 7ml"
+  },
+  {
+   "vid": 62822360056195,
+   "pid": 16385248035203,
+   "title": "Trussardi Ruby Red Eau de Parfum Gift Set 60ml + Stardust Body Emulsion 125ml – Women’s Fragrance Set",
+   "option": "Default Title",
+   "before": 29.99,
+   "after": 27.99,
+   "min_rrp": 26.94,
+   "sheet_name": "Trussardi Ruby Red Eau de Parfum Gift Set 60ml + Stardust Body Emulsion 125ml – Women’s Fragrance Set"
+  },
+  {
+   "vid": 63257672515971,
+   "pid": 16431528214915,
+   "title": "Paco Rabanne Lady Million Eau de Parfum 15ml",
+   "option": "Default Title",
+   "before": 29.99,
+   "after": 28.99,
+   "min_rrp": 27.54,
+   "sheet_name": "Paco Rabanne Lady Million Women'S EDP Spray 15ml"
+  },
+  {
+   "vid": 62805441872259,
+   "pid": 16381167239555,
+   "title": "Dunhill Desire Blue Eau de Toilette 100ml – Men’s Fresh Aquatic Fragrance",
+   "option": "Default Title",
+   "before": 28.99,
+   "after": 29.99,
+   "min_rrp": 28.74,
+   "sheet_name": "Dunhill Desire Blue Eau de Toilette 100ml – Men’s Fresh Aquatic Fragrance"
+  },
+  {
+   "vid": 62805483225475,
+   "pid": 16381181591939,
+   "title": "Dunhill Desire Gold Eau de Toilette 100ml – Men’s Woody Spicy Fragrance",
+   "option": "Default Title",
+   "before": 28.99,
+   "after": 29.99,
+   "min_rrp": 28.74,
+   "sheet_name": "Dunhill Desire Gold Eau de Toilette 100ml – Men’s Woody Spicy Fragrance"
+  },
+  {
+   "vid": 62805522219395,
+   "pid": 16381206823299,
+   "title": "Dunhill Desire Silver Eau de Toilette 100ml – Men’s Fresh Woody Fragrance",
+   "option": "Default Title",
+   "before": 28.99,
+   "after": 29.99,
+   "min_rrp": 28.74,
+   "sheet_name": "Dunhill Desire Silver Eau de Toilette 100ml – Men’s Fresh Woody Fragrance"
+  },
+  {
+   "vid": 62750299914627,
+   "pid": 16367171961219,
+   "title": "Azzaro Chrome Legend Eau de Toilette 75ml – Men’s Fresh Aromatic Fragrance",
+   "option": "Default Title",
+   "before": 27.99,
+   "after": 25.99,
+   "min_rrp": 25.14,
+   "sheet_name": "Azzaro Chrome Legend Eau de Toilette 75ml – Men’s Fresh Aromatic Fragrance"
+  },
+  {
+   "vid": 62770174230915,
+   "pid": 16373706948995,
+   "title": "Davidoff The Game Eau de Toilette 100ml – Men’s Woody Aromatic Fragrance",
+   "option": "Default Title",
+   "before": 27.99,
+   "after": 23.99,
+   "min_rrp": 23.34,
+   "sheet_name": "Davidoff The Game Eau de Toilette 100ml – Men’s Woody Aromatic Fragrance"
+  },
+  {
+   "vid": 62805426307459,
+   "pid": 16381152952707,
+   "title": "Etienne Aigner No. 1 Intense Eau de Toilette 100ml – Men’s Woody Spicy Fragrance",
+   "option": "Default Title",
+   "before": 27.99,
+   "after": 25.99,
+   "min_rrp": 25.02,
+   "sheet_name": "Etienne Aigner No. 1 Intense Eau de Toilette 100ml – Men’s Woody Spicy Fragrance"
+  },
+  {
+   "vid": 63200350503299,
+   "pid": 16421465325955,
+   "title": "Maison Alhambra Infini Rose Eau de Parfum 100ml",
+   "option": "Default Title",
+   "before": 27.99,
+   "after": 29.99,
+   "min_rrp": 26.94,
+   "sheet_name": "Maison Alhambra Infini Rose Eau de Parfum (EDP) 100ml – Unisex Fragrance"
+  },
+  {
+   "vid": 63257672614275,
+   "pid": 16431528313219,
+   "title": "Paco Rabanne Men's Miniature Eau de Toilette Set (1 Million, Invictus, Phantom) 3 x 4ml",
+   "option": "Default Title",
+   "before": 27.99,
+   "after": 23.99,
+   "min_rrp": 23.34,
+   "sheet_name": "Paco Rabanne Miniature Set EDT 3X4ml(1 Million+Invictus+Phantom) For Men"
+  },
+  {
+   "vid": 63257678578051,
+   "pid": 16431529361795,
+   "title": "Superdry Real Fragrance 01 Feminin Eau de Toilette 100ml",
+   "option": "Default Title",
+   "before": 27.99,
+   "after": 25.99,
+   "min_rrp": 23.34,
+   "sheet_name": "Real Superdry Fragrance 01 Feminin EDT 100ml"
+  },
+  {
+   "vid": 63257679724931,
+   "pid": 16431529755011,
+   "title": "Superdry Real Fragrance 02 Masculin Eau de Toilette 100ml",
+   "option": "Default Title",
+   "before": 27.99,
+   "after": 23.99,
+   "min_rrp": 23.34,
+   "sheet_name": "Real Superdry Fragrance 02 Masculin EDT 100ml"
+  },
+  {
+   "vid": 63257679757699,
+   "pid": 16431529787779,
+   "title": "Roberto Cavalli Florence Eau de Parfum",
+   "option": "50ml",
+   "before": 27.99,
+   "after": 23.99,
+   "min_rrp": 23.34,
+   "sheet_name": "Roberto Cavalli Florence Women'S EDP 50ml"
+  },
+  {
+   "vid": 63258917142915,
+   "pid": 16431676359043,
+   "title": "Salvatore Ferragamo Incanto Shine Eau de Toilette 50ml",
+   "option": "Default Title",
+   "before": 27.99,
+   "after": 24.99,
+   "min_rrp": 23.34,
+   "sheet_name": "Salvatore Ferragamo Incanto Shine Women'S EDT 50ml"
+  },
+  {
+   "vid": 63200332775811,
+   "pid": 16421454905731,
+   "title": "Guess Seductive Homme Red Eau de Toilette 100ml",
+   "option": "Default Title",
+   "before": 26.99,
+   "after": 27.99,
+   "min_rrp": 26.7,
+   "sheet_name": "Guess Seductive Homme Red Eau de Toilette (EDT) 100ml – Men's Fragrance"
+  },
+  {
+   "vid": 63254892773763,
+   "pid": 16431142142339,
+   "title": "Mugler Alien Goddess Supra Florale Eau de Parfum",
+   "option": "10ml",
+   "before": 26.99,
+   "after": 23.99,
+   "min_rrp": 22.98,
+   "sheet_name": "Mugler Alien Goddess Supra Florale EDP 10ml"
+  },
+  {
+   "vid": 62737922130307,
+   "pid": 16362455400835,
+   "title": "Philipp Plein No Limits Super Fresh Eau de Toilette 50ml – Men’s Fresh Woody Leather Fragrance",
+   "option": "Default Title",
+   "before": 25.99,
+   "after": 28.99,
+   "min_rrp": 28.62,
+   "sheet_name": "Philipp Plein No Limits Super Fresh Eau de Toilette 50ml – Men’s Fresh Woody Leather Fragrance"
+  },
+  {
+   "vid": 63254900736387,
+   "pid": 16431144272259,
+   "title": "Narciso Rodriguez For Her Eau de Parfum",
+   "option": "10ml",
+   "before": 25.99,
+   "after": 23.99,
+   "min_rrp": 21.54,
+   "sheet_name": "Narciso Rodriguez For Her Women'S EDP 10ml Purse Spray"
+  },
+  {
+   "vid": 63254900965763,
+   "pid": 16431144370563,
+   "title": "Narciso Rodriguez Musc Noir For Her Eau de Parfum",
+   "option": "10ml",
+   "before": 25.99,
+   "after": 23.99,
+   "min_rrp": 21.54,
+   "sheet_name": "Narciso Rodriguez Musc Noir For Her Women'S EDP 10ml Purse Spray"
+  },
+  {
+   "vid": 63254901031299,
+   "pid": 16431144403331,
+   "title": "Narciso Rodriguez Musc Noir Rose For Her Eau de Parfum 10ml",
+   "option": "Default Title",
+   "before": 25.99,
+   "after": 23.99,
+   "min_rrp": 21.54,
+   "sheet_name": "Narciso Rodriguez Musc Noir Rose For Her Women'S EDP 10ml Purse Spray"
+  },
+  {
+   "vid": 63254901064067,
+   "pid": 16431144436099,
+   "title": "Narciso Rodriguez Narciso Ambrée Eau de Parfum 10ml",
+   "option": "Default Title",
+   "before": 25.99,
+   "after": 23.99,
+   "min_rrp": 21.54,
+   "sheet_name": "Narciso Rodriguez Narciso Ambree Women'S EDP 10ml Purse Spray"
+  },
+  {
+   "vid": 63254901096835,
+   "pid": 16431144468867,
+   "title": "Narciso Rodriguez Narciso Cristal Eau de Parfum 10ml",
+   "option": "Default Title",
+   "before": 25.99,
+   "after": 23.99,
+   "min_rrp": 21.54,
+   "sheet_name": "Narciso Rodriguez Narciso Cristal Women'S EDP 10ml Purse Spray"
+  },
+  {
+   "vid": 63257658753411,
+   "pid": 16431526150531,
+   "title": "Narciso Rodriguez Pure Musc For Her Eau de Parfum 10ml",
+   "option": "Default Title",
+   "before": 25.99,
+   "after": 23.99,
+   "min_rrp": 21.54,
+   "sheet_name": "Narciso Rodriguez Pure Musc For Her Women'S EDP 10ml Purse Spray"
+  },
+  {
+   "vid": 62817788002691,
+   "pid": 16383696142723,
+   "title": "Escada Party Love Eau de Parfum 100ml – Women’s Fruity Gourmand Fragrance",
+   "option": "Default Title",
+   "before": 23.99,
+   "after": 19.99,
+   "min_rrp": 19.74,
+   "sheet_name": "Escada Party Love Eau de Parfum 100ml – Women’s Fruity Gourmand Fragrance"
+  },
+  {
+   "vid": 62737729782147,
+   "pid": 16362367287683,
+   "title": "Philipp Plein No Limits After Shave Balm 150ml – Men’s Grooming & Fragrance Care",
+   "option": "Default Title",
+   "before": 23.99,
+   "after": 20.99,
+   "min_rrp": 19.02,
+   "sheet_name": "Philipp Plein No Limits After Shave Balm 150ml – Men’s Grooming & Fragrance Care"
+  },
+  {
+   "vid": 63200312492419,
+   "pid": 16421444583811,
+   "title": "Franck Olivier Sun Java Intense Men Eau de Parfum 75ml",
+   "option": "Default Title",
+   "before": 23.99,
+   "after": 20.99,
+   "min_rrp": 20.58,
+   "sheet_name": "Franck Olivier Sun Java Intense Men Eau de Parfum (EDP) 75ml – Men's Fragrance"
+  },
+  {
+   "vid": 63200312623491,
+   "pid": 16421444649347,
+   "title": "Franck Olivier Sun Java Rose Oud Eau de Parfum 75ml",
+   "option": "Default Title",
+   "before": 23.99,
+   "after": 20.99,
+   "min_rrp": 20.58,
+   "sheet_name": "Franck Olivier Sun Java Rose Oud Eau de Parfum (EDP) 75ml – Unisex Fragrance"
+  },
+  {
+   "vid": 63200316916099,
+   "pid": 16421447401859,
+   "title": "Franck Olivier Sun Royal Oud Eau de Parfum 75ml",
+   "option": "Default Title",
+   "before": 23.99,
+   "after": 20.99,
+   "min_rrp": 20.58,
+   "sheet_name": "Franck Olivier Sun Royal Oud Eau de Parfum (EDP) 75ml – Unisex Fragrance"
+  },
+  {
+   "vid": 62750405951875,
+   "pid": 16367198437763,
+   "title": "Azzaro Pour Homme Deodorant Spray 150ml – Men’s Aromatic Fragranced Deodorant",
+   "option": "Default Title",
+   "before": 22.99,
+   "after": 17.99,
+   "min_rrp": 17.34,
+   "sheet_name": "Azzaro Pour Homme Deodorant Spray 150ml – Men’s Aromatic Fragranced Deodorant"
+  },
+  {
+   "vid": 63200323207555,
+   "pid": 16421451235715,
+   "title": "Franck Olivier Eau de Parfum",
+   "option": "50ml",
+   "before": 22.99,
+   "after": 18.99,
+   "min_rrp": 18.9,
+   "sheet_name": "Franck Olivier Eau de Parfum (EDP) 50ml – Women's Fragrance"
+  },
+  {
+   "vid": 62770147197315,
+   "pid": 16373690958211,
+   "title": "Davidoff Indigo Eau de Toilette 110ml – Men’s Aromatic Fougere Fragrance",
+   "option": "Default Title",
+   "before": 21.99,
+   "after": 20.99,
+   "min_rrp": 20.94,
+   "sheet_name": "Davidoff Indigo Eau de Toilette 110ml – Men’s Aromatic Fougere Fragrance"
+  },
+  {
+   "vid": 63200323305859,
+   "pid": 16421451334019,
+   "title": "Franck Olivier Bamboo America Men Eau de Toilette 75ml",
+   "option": "Default Title",
+   "before": 21.99,
+   "after": 20.99,
+   "min_rrp": 20.58,
+   "sheet_name": "Franck Olivier Bamboo America Men Eau de Toilette (EDT) 75ml – Men's Fragrance"
+  },
+  {
+   "vid": 63200329728387,
+   "pid": 16421453726083,
+   "title": "Franck Olivier Blue Touch Men Eau de Toilette 100ml",
+   "option": "Default Title",
+   "before": 21.99,
+   "after": 24.99,
+   "min_rrp": 21.3,
+   "sheet_name": "Franck Olivier Blue Touch Men Eau de Toilette (EDT) 100ml – Men's Fragrance"
+  },
+  {
+   "vid": 63200333365635,
+   "pid": 16421455266179,
+   "title": "Franck Olivier Giorgia Women Eau de Parfum 75ml",
+   "option": "Default Title",
+   "before": 21.99,
+   "after": 19.99,
+   "min_rrp": 19.98,
+   "sheet_name": "Franck Olivier Giorgia Women Eau de Parfum (EDP) 75ml – Women's Fragrance"
+  },
+  {
+   "vid": 63200334709123,
+   "pid": 16421456216451,
+   "title": "Franck Olivier In Black Men Eau de Toilette 75ml",
+   "option": "Default Title",
+   "before": 21.99,
+   "after": 19.99,
+   "min_rrp": 19.98,
+   "sheet_name": "Franck Olivier In Black Men Eau de Toilette (EDT) 75ml – Men's Fragrance"
+  },
+  {
+   "vid": 62741963571587,
+   "pid": 16364194595203,
+   "title": "Antonio Banderas Her Secret Desire Eau de Toilette 80ml – Women’s Fruity Floral Gourmand Fragrance",
+   "option": "Default Title",
+   "before": 20.99,
+   "after": 19.99,
+   "min_rrp": 19.14,
+   "sheet_name": "Antonio Banderas Her Secret Desire Eau de Toilette 80ml – Women’s Fruity Floral Gourmand Fragrance"
+  },
+  {
+   "vid": 62738192433539,
+   "pid": 16362530832771,
+   "title": "Abercrombie & Fitch Naturally Fierce Eau de Parfum 50ml – Women’s Floral Woody Fragrance",
+   "option": "Default Title",
+   "before": 19.99,
+   "after": 20.99,
+   "min_rrp": 19.74,
+   "sheet_name": "Abercrombie & Fitch Naturally Fierce Eau de Parfum 50ml – Women’s Floral Woody Fragrance"
+  },
+  {
+   "vid": 62755196404099,
+   "pid": 16364153799043,
+   "title": "Antonio Banderas Diavolo Eau de Toilette – Men’s Warm Spicy Woody Fragrance",
+   "option": "100ml",
+   "before": 19.99,
+   "after": 17.99,
+   "min_rrp": 17.34,
+   "sheet_name": "Antonio Banderas Diavolo Eau de Toilette – Men’s Warm Spicy Woody Fragrance"
+  },
+  {
+   "vid": 58072982651267,
+   "pid": 15974997361027,
+   "title": "Korloff Paris Discovery Set Eau De Parfum 3x10ML",
+   "option": "Default Title",
+   "before": 19.99,
+   "after": 18.99,
+   "min_rrp": 18.18,
+   "sheet_name": "Korloff Paris Discovery Set Eau De Parfum 3x10ML"
+  },
+  {
+   "vid": 63200323174787,
+   "pid": 16421451235715,
+   "title": "Franck Olivier Eau de Parfum",
+   "option": "25ml",
+   "before": 19.99,
+   "after": 17.99,
+   "min_rrp": 17.34,
+   "sheet_name": "Franck Olivier Eau de Parfum (EDP) 25ml – Women's Fragrance"
+  },
+  {
+   "vid": 63200350470531,
+   "pid": 16421465293187,
+   "title": "Maison Alhambra Galatea Eau de Parfum 100ml",
+   "option": "Default Title",
+   "before": 19.99,
+   "after": 18.99,
+   "min_rrp": 18.78,
+   "sheet_name": "Maison Alhambra Galatea Eau de Parfum (EDP) 100ml – Unisex Fragrance"
+  },
+  {
+   "vid": 62763484086659,
+   "pid": 16372996080003,
+   "title": "Calvin Klein Defy Eau de Parfum 10ml Miniature – Men’s Fresh Woody Fragrance",
+   "option": "Default Title",
+   "before": 18.99,
+   "after": 17.99,
+   "min_rrp": 17.94,
+   "sheet_name": "Calvin Klein Defy Eau de Parfum 10ml Miniature – Men’s Fresh Woody Fragrance"
+  },
+  {
+   "vid": 62764122472835,
+   "pid": 16373173715331,
+   "title": "Calvin Klein My Euphoria Eau de Parfum 10ml Miniature – Women’s Floral Gourmand Fragrance",
+   "option": "Default Title",
+   "before": 18.99,
+   "after": 17.99,
+   "min_rrp": 17.94,
+   "sheet_name": "Calvin Klein My Euphoria Eau de Parfum 10ml Miniature – Women’s Floral Gourmand Fragrance"
+  },
+  {
+   "vid": 62764010733955,
+   "pid": 16373147271555,
+   "title": "Calvin Klein Eternity Aromatic Essence Parfum Intense 10ml Miniature – Men’s Aromatic Woody Fragrance",
+   "option": "Default Title",
+   "before": 18.99,
+   "after": 17.99,
+   "min_rrp": 17.94,
+   "sheet_name": "Calvin Klein Eternity Aromatic Essence Parfum Intense 10ml Miniature – Men’s Aromatic Woody Fragrance"
+  },
+  {
+   "vid": 62763837489539,
+   "pid": 16373111062915,
+   "title": "Calvin Klein Eternity Parfum 10ml Miniature – Men’s Warm Aromatic Fragrance",
+   "option": "Default Title",
+   "before": 18.99,
+   "after": 17.99,
+   "min_rrp": 17.94,
+   "sheet_name": "Calvin Klein Eternity Parfum 10ml Miniature – Men’s Warm Aromatic Fragrance"
+  },
+  {
+   "vid": 63200347095427,
+   "pid": 16421463130499,
+   "title": "Jaguar Classic Red Eau de Toilette 100ml",
+   "option": "Default Title",
+   "before": 18.99,
+   "after": 17.99,
+   "min_rrp": 17.34,
+   "sheet_name": "Jaguar Classic Red Eau de Toilette (EDT) 100ml – Unisex Fragrance"
+  },
+  {
+   "vid": 63200318095747,
+   "pid": 16421448188291,
+   "title": "Guess 1981 Body Mist 250ml",
+   "option": "Default Title",
+   "before": 17.99,
+   "after": 15.99,
+   "min_rrp": 15.54,
+   "sheet_name": "Guess 1981 Body Mist 250ml – Women's Fragrance"
+  },
+  {
+   "vid": 63200318128515,
+   "pid": 16421448221059,
+   "title": "Guess 1981 Indigo Body Mist 250ml",
+   "option": "Default Title",
+   "before": 17.99,
+   "after": 15.99,
+   "min_rrp": 15.54,
+   "sheet_name": "Guess 1981 Indigo Body Mist 250ml – Women's Fragrance"
+  },
+  {
+   "vid": 63200318161283,
+   "pid": 16421448253827,
+   "title": "Guess 1981 Los Angeles Body Mist 250ml",
+   "option": "Default Title",
+   "before": 17.99,
+   "after": 15.99,
+   "min_rrp": 15.54,
+   "sheet_name": "Guess 1981 Los Angeles Body Mist 250ml – Women's Fragrance"
+  },
+  {
+   "vid": 63200352338307,
+   "pid": 16421466571139,
+   "title": "Fun & Basics Be Fun Man Eau de Toilette 100ml",
+   "option": "Default Title",
+   "before": 15.99,
+   "after": 14.99,
+   "min_rrp": 14.58,
+   "sheet_name": "Fun & Basics Be Fun Men Eau de Toilette (EDT) 100ml – Men's Fragrance"
+  },
+  {
+   "vid": 63200352403843,
+   "pid": 16421466636675,
+   "title": "Fun & Basics Funtastic Man Eau de Parfum 100ml",
+   "option": "Default Title",
+   "before": 15.99,
+   "after": 14.99,
+   "min_rrp": 14.58,
+   "sheet_name": "Fun & Basics Funtastic Men Eau de Parfum (EDP) 100ml – Men's Fragrance"
+  },
+  {
+   "vid": 63254889988483,
+   "pid": 16431141749123,
+   "title": "Lanvin Mon Éclat Eau de Parfum Mini with Pouch 7.5ml",
+   "option": "Default Title",
+   "before": 15.99,
+   "after": 14.99,
+   "min_rrp": 14.94,
+   "sheet_name": "Lanvin Mini Pouch+Mon Eclat EDP 7.5ml Spray"
+  },
+  {
+   "vid": 62636699287939,
+   "pid": 16326984532355,
+   "title": "Giorgio Armani Code Eau de Toilette 125ml Refillable – Men’s Woody Aromatic Fragrance",
+   "option": "Default Title",
+   "before": 76.99,
+   "after": 81.99,
+   "min_rrp": 76.14,
+   "sheet_name": "Giorgio Armani Code EDT 125ml Refillable for Men"
+  },
+  {
+   "vid": 58100420706691,
+   "pid": 15981348356483,
+   "title": "Signature Black Pour Homme 100ml EDP",
+   "option": "Default Title",
+   "before": 37.99,
+   "after": 36.99,
+   "min_rrp": 34.14,
+   "sheet_name": "Signature Black Pour Homme 100ml EDP"
+  },
+  {
+   "vid": 58100459667843,
+   "pid": 15981366215043,
+   "title": "Signature Le Femme Gold 100ml EDP Spray",
+   "option": "Default Title",
+   "before": 42.99,
+   "after": 35.99,
+   "min_rrp": 34.14,
+   "sheet_name": "Signature le Femme Gold Eau de Parfum (EDP) 100ml – Women's Fragrance"
+  },
+  {
+   "vid": 63257680150915,
+   "pid": 16431530017155,
+   "title": "Roberto Cavalli Uomo Parfum 100ml",
+   "option": "Default Title",
+   "before": 35.99,
+   "after": 34.99,
+   "min_rrp": 34.14,
+   "sheet_name": "Roberto Cavalli Uomo Men'S Parfum 100ml"
+  },
+  {
+   "vid": 62564607099267,
+   "pid": 16301258703235,
+   "title": "Dolce & Gabbana Men’s Miniature Fragrance Set – Devotion, K EDT, K EDP, The One & Light Blue Pour Homme",
+   "option": "Default Title",
+   "before": 42.99,
+   "after": 43.99,
+   "min_rrp": 42.54,
+   "sheet_name": "Dolce & Gabbana Men’s Miniature Fragrance Set – Devotion, K EDT, K EDP, The One & Light Blue Pour Homme"
+  },
+  {
+   "vid": 58100393378179,
+   "pid": 15981338886531,
+   "title": "Signature Blue 100ml Edp",
+   "option": "Default Title",
+   "before": 38.99,
+   "after": 31.99,
+   "min_rrp": 31.74,
+   "sheet_name": "Signature Blue – Unisex Fragrance"
+  },
+  {
+   "vid": 63254877143427,
+   "pid": 16431139258755,
+   "title": "Lalique de Lalique Eau de Parfum 100ml",
+   "option": "Default Title",
+   "before": 32.99,
+   "after": 31.99,
+   "min_rrp": 31.62,
+   "sheet_name": "Lalique De Lalique 100ml EDP"
+  },
+  {
+   "vid": 63257661112707,
+   "pid": 16431526543747,
+   "title": "Paco Rabanne Fame Eau de Parfum & Parfum Mini Set 4ml + 4ml",
+   "option": "Default Title",
+   "before": 32.99,
+   "after": 30.99,
+   "min_rrp": 30.54,
+   "sheet_name": "Paco Rabanne Fame Giftset EDP Splash 4ml+ Parfum Splash 4ml"
+  },
+  {
+   "vid": 63254877274499,
+   "pid": 16431139291523,
+   "title": "Lalique Hommage à l'Homme Eau de Toilette & Shower Gel Gift Set 100ml + 150ml",
+   "option": "Default Title",
+   "before": 31.99,
+   "after": 40.99,
+   "min_rrp": 40.26,
+   "sheet_name": "Lalique Hommage A L'Homme 100ml EDT + 150ml Sg Giftset"
+  },
+  {
+   "vid": 63200334414211,
+   "pid": 16421456019843,
+   "title": "Guess Seductive Noir Eau de Toilette Gift Set 75ml + 100ml + 15ml",
+   "option": "Default Title",
+   "before": 30.99,
+   "after": 33.99,
+   "min_rrp": 33.54,
+   "sheet_name": "Guess Seductive Noir Set + Bl + + Pouch Eau de Toilette (EDT) 75ml + 100ml + 15ml – Women's Fragrance Gift Set"
+  },
+  {
+   "vid": 58055226032515,
+   "pid": 15970470691203,
+   "title": "Fumeri 540 Unisex Eau De Parfum 100ML",
+   "option": "Default Title",
+   "before": 28.99,
+   "after": 29.99,
+   "min_rrp": 29.34,
+   "sheet_name": "Fumeri 540 Eau de Parfum (EDP) 100ml – Unisex Fragrance"
+  },
+  {
+   "vid": 63257678610819,
+   "pid": 16431529394563,
+   "title": "Superdry Real Fragrance 02 Feminin Eau de Toilette 100ml",
+   "option": "Default Title",
+   "before": 27.99,
+   "after": 23.99,
+   "min_rrp": 23.34,
+   "sheet_name": "Real Superdry Fragrance 02 Feminin EDT 100ml"
+  },
+  {
+   "vid": 63200328941955,
+   "pid": 16421453562243,
+   "title": "Franck Olivier Black Touch Eau de Toilette & Deodorant Gift Set 100ml + 250ml",
+   "option": "Default Title",
+   "before": 24.99,
+   "after": 26.99,
+   "min_rrp": 26.82,
+   "sheet_name": "Franck Olivier Black Touch + Deodorant Coffret Set (new) Eau de Toilette (EDT) 100ml + 250ml – Unisex Fragrance Gift Set"
+  },
+  {
+   "vid": 62763567546755,
+   "pid": 16373033402755,
+   "title": "Calvin Klein Defy Parfum 10ml Miniature – Men’s Warm Woody Fragrance",
+   "option": "Default Title",
+   "before": 18.99,
+   "after": 17.99,
+   "min_rrp": 17.94,
+   "sheet_name": "Calvin Klein Defy Parfum 10ml Miniature – Men’s Warm Woody Fragrance"
+  },
+  {
+   "vid": 62764081152387,
+   "pid": 16373161525635,
+   "title": "Calvin Klein Eternity Aromatic Essence Parfum Intense 10ml Miniature – Women’s Aromatic Floral Fragrance",
+   "option": "Default Title",
+   "before": 18.99,
+   "after": 19.99,
+   "min_rrp": 19.14,
+   "sheet_name": "Calvin Klein Eternity Aromatic Essence Parfum Intense 10ml Miniature – Women’s Aromatic Floral Fragrance"
+  },
+  {
+   "vid": 63200352371075,
+   "pid": 16421466603907,
+   "title": "Fun & Basics Be Fun Women Eau de Toilette 100ml",
+   "option": "Default Title",
+   "before": 15.99,
+   "after": 14.99,
+   "min_rrp": 14.58,
+   "sheet_name": "Fun & Basics Be Fun Women Eau de Toilette (EDT) 100ml – Women's Fragrance"
+  },
+  {
+   "vid": 63200352436611,
+   "pid": 16421466669443,
+   "title": "Fun & Basics Funtastic Woman Eau de Parfum 100ml",
+   "option": "Default Title",
+   "before": 15.99,
+   "after": 14.99,
+   "min_rrp": 14.58,
+   "sheet_name": "Fun & Basics Funtastic Women Eau de Parfum (EDP) 100ml – Women's Fragrance"
+  }
+ ],
+ "held": [
+  {
+   "vid": 63254889857411,
+   "title": "Lalique Noir Premier Or Intemporel 1888 Eau de Parfum 100ml",
+   "price": 31.99,
+   "sheet_final": 84.99,
+   "why": "Lalique Noir Premier 1888: £31.99 → £84.99 (you said leave Lalique alone on 3 Dec)"
+  },
+  {
+   "vid": 62790932922755,
+   "title": "Carolina Herrera Bad Boy Extreme Eau de Parfum – Men’s Warm Spicy Amber Fragrance",
+   "price": 50.99,
+   "sheet_final": 20.99,
+   "why": "Sheet gives the 50ml Bad Boy Extreme £20.99 (the 10ml price?): check"
+  },
+  {
+   "vid": 62790932889987,
+   "title": "Carolina Herrera Bad Boy Extreme Eau de Parfum – Men’s Warm Spicy Amber Fragrance",
+   "price": 19.99,
+   "sheet_final": 20.99,
+   "why": "Sheet row is Bad Boy Le Parfum 10ml, not Bad Boy Extreme"
+  },
+  {
+   "vid": 62822853378435,
+   "title": "Nina Ricci L'Air du Temps Eau de Toilette– Women’s Floral Fragrance",
+   "price": 43.99,
+   "sheet_final": "43.99 / 42.99",
+   "why": "Sheet lists this option twice with different Final RRPs"
+  },
+  {
+   "vid": 62823075676547,
+   "title": "Juicy Couture Viva La Juicy Rosé Eau de Parfum – Women’s Floral Fruity Fragrance",
+   "price": 32.99,
+   "sheet_final": "32.99 / 31.99",
+   "why": "Sheet lists this option twice with different Final RRPs"
+  },
+  {
+   "vid": 62763631149443,
+   "title": "Calvin Klein Defy Parfum – Men’s Warm Woody Fragrance",
+   "price": 34.99,
+   "sheet_final": "34.99 / 32.99",
+   "why": "Sheet lists this option twice with different Final RRPs"
+  }
+ ],
+ "note": "undo: productVariantsBulkUpdate each vid back to before"
+}
