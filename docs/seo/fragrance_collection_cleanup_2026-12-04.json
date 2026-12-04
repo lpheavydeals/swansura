@@ -1,0 +1,7 @@
+{"date":"2026-12-04","request":"Fragrance page type filter listed Serums / Moisturisers / More","collection":"gid://shopify/Collection/689527685507 (fragrance)","removed_from_fragrance":[
+ {"id":"gid://shopify/Product/16378704298371","title":"Shiseido Ultimune Power Infusing Concentrate Face Serum 30ml","type_label":"Serums","still_in":["serum","skincare","shiseido","concern-hydration","price-25-50","dry-skin"]},
+ {"id":"gid://shopify/Product/16378696630659","title":"Shiseido Complete Cleansing Microfoam 180ml","type_label":"More","still_in":["cleanser","skincare","shiseido","price-25-50"]},
+ {"id":"gid://shopify/Product/16372946895235","title":"Coach Green Shower Gel 100ml","type_label":"Moisturisers","still_in":["bodycare","coach","price-0-15","shower-gel-body-wash","gifts-for-him","stocking-fillers","mens-grooming","gifts-under-50"]}],
+ "kept":"Acqua di Parma Colonia Essenza Deodorant Stick 75ml (type 'Deodorants', a fragrance item)",
+ "undo":"productUpdate(product:{id, collectionsToJoin:[fragrance collection id]}) for each; they rejoin at the end of the manual order",
+ "result":"fragrance collection 705 -> 702 products; all other products carry For her / For him / Unisex"}
