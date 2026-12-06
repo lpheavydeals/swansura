@@ -103,7 +103,7 @@ f1:hook('VILVAH · SHIPPED FROM THE UK','Your <span class="s">milk</span> routin
  l1:hook('VILVAH · SHIPPED FROM THE UK','Two jars,<br><span class="s">one routine</span>'),
  l2:lab('STEP 1','Under Eye Cream'), l2b:line(['shea butter','bakuchiol','bamboo extract']),
  l3:capb('<span class="s">dot, then pat</span> gently'),
- l4:lab('STEP 2','Ultra Moisturising Cream'), l4b:line(['olive squalane','white lily oil','shea butter']),
+ l4:lab('STEP 2','Ultra Moisturising Cream'), l4b:line(['olive squalane','goji berry','white lily oil']),
  l5:capb('<span class="s">eyes first</span>, then face',P1+' · Free UK delivery over £40'),
  lend:end2('lend.jpg','Vilvah Face Lift Kit','Under eye cream + moisturiser · £35.99','Free UK delivery over £40'),
  r1:hook('VILVAH · SHIPPED FROM THE UK','A light <span class="s">milk</span> serum'),
