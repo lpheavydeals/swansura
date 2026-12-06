@@ -80,3 +80,7 @@ if 'y' in W:
 if 'l' in W:
     build('Vilvah_FaceLiftKit_9x16.mp4',[('st/lift_wide.mp4',0,2.6,1,'','fade'),(UE,4.0,5.0,0.6,SQ,'fade'),(UE,5.0,7.0,0.85,SQ,'dissolve'),(UE,8.0,9.8,0.85,SQ,'fade'),('st/lift_ultra.mp4',0,2.6,1,'','dissolve'),(UE,10.0,12.6,0.85,SQ)],
       [('l1',0,0),('l2',1,2),('l2b',1,2),('l3',3,3),('l4',4,4),('l4b',4,4),('l5',5,5)],f'{OVD}/lend.png',E,MD,'fade')
+if 'z' in W:
+    build('Vilvah_BetterAgeingKit_9x16.mp4',[('st/ba_wide.mp4',0,2.6,1,'','fade'),(A,9.9,11.5,0.8,'crop=760:1351:160:569','fade'),(A,12.1,12.9,0.6,'crop=700:1244:300:676','dissolve'),
+        (A,16.0,17.6,0.85,'','fade'),('st/ba_cream.mp4',0,2.6,1,'','dissolve'),('st/ba_wide2.mp4',0,2.6,1)],
+      [('z1',0,0),('z2',1,2),('z2b',1,2),('z3',3,3),('z4',4,4),('z4b',4,4),('z5',5,5)],f'{OVD}/zend.png',E,A,'fade')
