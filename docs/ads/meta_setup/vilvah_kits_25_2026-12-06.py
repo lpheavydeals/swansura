@@ -25,6 +25,8 @@ ADS=[('990666766968753','Vilvah AM PM Serum Kit | Creator | £25 test',S+'vilvah
       "Vilvah's Milk Face Kit, shipped from our UK stock 🥛 Milk Mud Mask once or twice a week, Milk Drops serum every day."+U),
      ('41021691504084746','Vilvah Face Lift Kit | Video | £25 test',S+'vilvah-face-lift-kit',
       "Vilvah's Face Lift Kit, shipped from our UK stock 🌿 Ultra Moisturising Cream for the face, Under Eye Cream for the eye area."+U)]
+ADS+=[('1490945759637105','Vilvah AM PM Serum Kit | Creator 2 | £25 test',ADS[0][2],ADS[0][3]),
+      ('1643892144100116','Vilvah Face Brightening Kit | Creator 2 | £25 test',ADS[1][2],ADS[1][3])]  # user, 6 Dec: add these two
 if 'campaign' not in out:
     out['campaign']=call('POST',f'{ACT}/campaigns',name='SW | Sales | Vilvah Kits | UK',objective='OUTCOME_SALES',status='PAUSED',
         special_ad_categories=[],is_adset_budget_sharing_enabled='false')['id'];save()
