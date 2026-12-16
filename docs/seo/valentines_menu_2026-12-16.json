@@ -1,0 +1,2844 @@
+{
+ "sw-main": {
+  "id": "gid://shopify/Menu/333156680067",
+  "title": "Swansura main menu",
+  "before": [
+   {
+    "id": "gid://shopify/MenuItem/834005434755",
+    "title": "Skincare",
+    "url": "/collections/skincare",
+    "type": "HTTP",
+    "items": [
+     {
+      "id": "gid://shopify/MenuItem/834005467523",
+      "title": "By type",
+      "url": "/collections/skincare",
+      "type": "HTTP",
+      "items": [
+       {
+        "id": "gid://shopify/MenuItem/834005500291",
+        "title": "Serums",
+        "url": "/collections/serum",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834005533059",
+        "title": "Moisturisers",
+        "url": "/collections/moisturizers-gels",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834005565827",
+        "title": "Masks",
+        "url": "/collections/face-mask-pack",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834005598595",
+        "title": "Toners",
+        "url": "/collections/toner",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834005631363",
+        "title": "Cleansers",
+        "url": "/collections/cleanser",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834005664131",
+        "title": "Kits & routines",
+        "url": "/collections/skincare-tools-kits",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834005696899",
+        "title": "Sun care",
+        "url": "/collections/sunscreen",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834005729667",
+        "title": "Lip care",
+        "url": "/collections/lip-balm",
+        "type": "HTTP"
+       }
+      ]
+     },
+     {
+      "id": "gid://shopify/MenuItem/834005762435",
+      "title": "By concern",
+      "url": "/collections/skincare",
+      "type": "HTTP",
+      "items": [
+       {
+        "id": "gid://shopify/MenuItem/834005795203",
+        "title": "Acne & oil control",
+        "url": "/collections/concern-acne",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834005827971",
+        "title": "Glow & even tone",
+        "url": "/collections/concern-glow",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834005860739",
+        "title": "Deep hydration",
+        "url": "/collections/concern-hydration",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834005893507",
+        "title": "Lip care",
+        "url": "/collections/concern-lips",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834005926275",
+        "title": "Sun care",
+        "url": "/collections/concern-sun",
+        "type": "HTTP"
+       }
+      ]
+     },
+     {
+      "id": "gid://shopify/MenuItem/834005959043",
+      "title": "Most searched",
+      "url": "/collections/skincare",
+      "type": "HTTP",
+      "items": [
+       {
+        "id": "gid://shopify/MenuItem/834005991811",
+        "title": "Moisturiser for dry skin",
+        "url": "/collections/moisturiser-for-dry-skin",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834006024579",
+        "title": "Face wash for oily skin",
+        "url": "/collections/face-wash-for-oily-skin",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834006057347",
+        "title": "Face wash for dry skin",
+        "url": "/collections/face-wash-for-dry-skin",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834006090115",
+        "title": "Toner for dry skin",
+        "url": "/collections/toner-for-dry-skin",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834006122883",
+        "title": "Lip balm for dry lips",
+        "url": "/collections/lip-balm-for-dry-lips",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834006155651",
+        "title": "Natural sunscreen",
+        "url": "/collections/natural-sunscreen",
+        "type": "HTTP"
+       }
+      ]
+     },
+     {
+      "id": "gid://shopify/MenuItem/834006188419",
+      "title": "Brands",
+      "url": "/collections/skincare",
+      "type": "HTTP",
+      "items": [
+       {
+        "id": "gid://shopify/MenuItem/834006221187",
+        "title": "Deyga",
+        "url": "/collections/deyga",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834006253955",
+        "title": "Vilvah",
+        "url": "/collections/vilvah",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834006286723",
+        "title": "Highborn London",
+        "url": "/collections/highborn-london",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834006319491",
+        "title": "Swansura Selection",
+        "url": "/collections/swansura-selection",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834006352259",
+        "title": "Shiseido",
+        "url": "/collections/shiseido",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834006385027",
+        "title": "Coach",
+        "url": "/collections/coach",
+        "type": "HTTP"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "gid://shopify/MenuItem/834006417795",
+    "title": "Haircare",
+    "url": "/collections/haircare",
+    "type": "HTTP",
+    "items": [
+     {
+      "id": "gid://shopify/MenuItem/834006450563",
+      "title": "By type",
+      "url": "/collections/haircare",
+      "type": "HTTP",
+      "items": [
+       {
+        "id": "gid://shopify/MenuItem/834006483331",
+        "title": "Hair oil",
+        "url": "/collections/hair-oil",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834006516099",
+        "title": "Kits & routines",
+        "url": "/collections/haircare-tools-kits",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834006548867",
+        "title": "Shampoo",
+        "url": "/collections/shampoo",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834006581635",
+        "title": "Moisturisers",
+        "url": "/collections/hair-styling-products",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834006614403",
+        "title": "Serums",
+        "url": "/collections/hair-serum-for-frizzy-hair",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834006647171",
+        "title": "Masks",
+        "url": "/collections/hair-mask",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834006679939",
+        "title": "Conditioner",
+        "url": "/collections/conditioner",
+        "type": "HTTP"
+       }
+      ]
+     },
+     {
+      "id": "gid://shopify/MenuItem/834006712707",
+      "title": "By concern",
+      "url": "/collections/haircare",
+      "type": "HTTP",
+      "items": [
+       {
+        "id": "gid://shopify/MenuItem/834006745475",
+        "title": "Hair fall",
+        "url": "/collections/concern-hairfall",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834006778243",
+        "title": "Dandruff",
+        "url": "/collections/concern-dandruff",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834006811011",
+        "title": "Deep hydration",
+        "url": "/collections/concern-hydration",
+        "type": "HTTP"
+       }
+      ]
+     },
+     {
+      "id": "gid://shopify/MenuItem/834006843779",
+      "title": "Most searched",
+      "url": "/collections/haircare",
+      "type": "HTTP",
+      "items": [
+       {
+        "id": "gid://shopify/MenuItem/834006876547",
+        "title": "Hair oil for dry hair",
+        "url": "/collections/hair-oil-for-dry-hair",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834006909315",
+        "title": "Hair mask for dry hair",
+        "url": "/collections/hair-mask-for-dry-hair",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834006942083",
+        "title": "Shampoo for dandruff",
+        "url": "/collections/shampoo-for-dandruff",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834006974851",
+        "title": "Hair serum for frizzy hair",
+        "url": "/collections/hair-serum-for-frizzy-hair",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834007007619",
+        "title": "Hair growth oil",
+        "url": "/collections/hair-growth-oil",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834007040387",
+        "title": "Shampoo for hair loss",
+        "url": "/collections/shampoo-for-hair-loss",
+        "type": "HTTP"
+       }
+      ]
+     },
+     {
+      "id": "gid://shopify/MenuItem/834007073155",
+      "title": "Brands",
+      "url": "/collections/haircare",
+      "type": "HTTP",
+      "items": [
+       {
+        "id": "gid://shopify/MenuItem/834007105923",
+        "title": "Deyga",
+        "url": "/collections/deyga",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834007138691",
+        "title": "Vilvah",
+        "url": "/collections/vilvah",
+        "type": "HTTP"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "gid://shopify/MenuItem/834007171459",
+    "title": "Bath & Body",
+    "url": "/collections/bodycare",
+    "type": "HTTP",
+    "items": []
+   },
+   {
+    "id": "gid://shopify/MenuItem/834007204227",
+    "title": "Fragrance",
+    "url": "/collections/fragrance",
+    "type": "HTTP",
+    "items": [
+     {
+      "id": "gid://shopify/MenuItem/834007236995",
+      "title": "For",
+      "url": "/collections/fragrance",
+      "type": "HTTP",
+      "items": [
+       {
+        "id": "gid://shopify/MenuItem/834007269763",
+        "title": "For her",
+        "url": "/collections/perfume-for-women",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834007302531",
+        "title": "For him",
+        "url": "/collections/perfume-for-men",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834007335299",
+        "title": "Unisex",
+        "url": "/collections/unisex-perfume",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834007368067",
+        "title": "Minis & sets",
+        "url": "/collections/perfume-gift-sets",
+        "type": "HTTP"
+       }
+      ]
+     },
+     {
+      "id": "gid://shopify/MenuItem/834007400835",
+      "title": "Scent family",
+      "url": "/collections/fragrance",
+      "type": "HTTP",
+      "items": [
+       {
+        "id": "gid://shopify/MenuItem/834007433603",
+        "title": "Oud",
+        "url": "/collections/scent-oud",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834007466371",
+        "title": "Amber",
+        "url": "/collections/scent-amber",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834007499139",
+        "title": "Floral",
+        "url": "/collections/scent-floral",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834007531907",
+        "title": "Woody",
+        "url": "/collections/scent-woody",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834007564675",
+        "title": "Fresh",
+        "url": "/collections/scent-fresh",
+        "type": "HTTP"
+       }
+      ]
+     },
+     {
+      "id": "gid://shopify/MenuItem/834007597443",
+      "title": "Houses",
+      "url": "/collections/fragrance",
+      "type": "HTTP",
+      "items": [
+       {
+        "id": "gid://shopify/MenuItem/834007630211",
+        "title": "anatomē",
+        "url": "/collections/anatome",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834007662979",
+        "title": "Tiziana Terenzi",
+        "url": "/collections/tiziana-terenzi",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834007695747",
+        "title": "Hemel",
+        "url": "/collections/hemel",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834007728515",
+        "title": "Fumeri",
+        "url": "/collections/fumeri",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834007761283",
+        "title": "Al Haramain",
+        "url": "/collections/al-haramain",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834007794051",
+        "title": "Signature D'orient",
+        "url": "/collections/signature-dorient",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834007826819",
+        "title": "Gucci",
+        "url": "/collections/gucci",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834007859587",
+        "title": "Jo Milano",
+        "url": "/collections/jo-milano",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834007892355",
+        "title": "Dunhill",
+        "url": "/collections/dunhill",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834007925123",
+        "title": "Dolce & Gabbana",
+        "url": "/collections/dolce-gabbana",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/835258777987",
+        "title": "Lattafa",
+        "url": "/collections/lattafa",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/835258810755",
+        "title": "Guess",
+        "url": "/collections/guess",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834007957891",
+        "title": "All brands A–Z",
+        "url": "/collections",
+        "type": "HTTP"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "gid://shopify/MenuItem/834007990659",
+    "title": "Routines",
+    "url": "/pages/rituals",
+    "type": "HTTP",
+    "items": [
+     {
+      "id": "gid://shopify/MenuItem/834008023427",
+      "title": "Skincare routines",
+      "url": "/pages/rituals",
+      "type": "HTTP",
+      "items": [
+       {
+        "id": "gid://shopify/MenuItem/834008056195",
+        "title": "Clear Skin Routine",
+        "url": "/pages/rituals",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834008088963",
+        "title": "Vitamin C Glow Routine",
+        "url": "/pages/rituals",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834008121731",
+        "title": "Deep Hydration Routine",
+        "url": "/pages/rituals",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834008154499",
+        "title": "Milk Glow Routine",
+        "url": "/pages/rituals",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834008187267",
+        "title": "Sensitive Skin Routine",
+        "url": "/pages/rituals",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834008220035",
+        "title": "Mature Skin Routine",
+        "url": "/pages/rituals",
+        "type": "HTTP"
+       }
+      ]
+     },
+     {
+      "id": "gid://shopify/MenuItem/834008252803",
+      "title": "Hair routines",
+      "url": "/pages/rituals",
+      "type": "HTTP",
+      "items": [
+       {
+        "id": "gid://shopify/MenuItem/834008285571",
+        "title": "Hair Care Routine",
+        "url": "/pages/rituals",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834008318339",
+        "title": "Smooth & Shine Routine",
+        "url": "/pages/rituals",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834008351107",
+        "title": "Calm Scalp Duo",
+        "url": "/pages/rituals",
+        "type": "HTTP"
+       }
+      ]
+     },
+     {
+      "id": "gid://shopify/MenuItem/834008383875",
+      "title": "Body & bath",
+      "url": "/pages/rituals",
+      "type": "HTTP",
+      "items": [
+       {
+        "id": "gid://shopify/MenuItem/834008416643",
+        "title": "Body Polish Ritual",
+        "url": "/pages/rituals",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834008449411",
+        "title": "Foot Spa at Home",
+        "url": "/pages/rituals",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834008482179",
+        "title": "Sleep Ritual",
+        "url": "/pages/rituals",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834008514947",
+        "title": "Lip Wardrobe",
+        "url": "/pages/rituals",
+        "type": "HTTP"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "gid://shopify/MenuItem/834008547715",
+    "title": "Gifts & Sets",
+    "url": "/collections/sets-combos",
+    "type": "HTTP",
+    "items": [
+     {
+      "id": "gid://shopify/MenuItem/834008580483",
+      "title": "Christmas 2026",
+      "url": "/collections/sets-combos",
+      "type": "HTTP",
+      "items": [
+       {
+        "id": "gid://shopify/MenuItem/834008613251",
+        "title": "Advent calendars",
+        "url": "/pages/advent",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834008646019",
+        "title": "Skin Studio Advent",
+        "url": "/pages/advent#skin",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834008678787",
+        "title": "Scent Studio Advent",
+        "url": "/pages/advent#scent",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834008711555",
+        "title": "Stocking fillers",
+        "url": "/collections/stocking-fillers",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/835559817603",
+        "title": "Christmas gifts",
+        "url": "/collections/christmas-gifts",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/835559850371",
+        "title": "Black Friday",
+        "url": "/collections/black-friday",
+        "type": "HTTP"
+       }
+      ]
+     },
+     {
+      "id": "gid://shopify/MenuItem/834008744323",
+      "title": "By recipient",
+      "url": "/collections/sets-combos",
+      "type": "HTTP",
+      "items": [
+       {
+        "id": "gid://shopify/MenuItem/834008777091",
+        "title": "Gifts for her",
+        "url": "/collections/gifts-for-her",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834008809859",
+        "title": "Gifts for him",
+        "url": "/collections/gifts-for-him",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/835559883139",
+        "title": "Perfume gift sets for her",
+        "url": "/collections/perfume-gift-sets-for-her",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/835559915907",
+        "title": "Aftershave gift sets for him",
+        "url": "/collections/aftershave-gift-sets-for-him",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/835559948675",
+        "title": "Skincare gift sets",
+        "url": "/collections/skincare-gift-sets",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834008842627",
+        "title": "Perfume gift sets",
+        "url": "/collections/perfume-gift-sets",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834008875395",
+        "title": "All gift sets",
+        "url": "/collections/sets-combos",
+        "type": "HTTP"
+       }
+      ]
+     },
+     {
+      "id": "gid://shopify/MenuItem/834008908163",
+      "title": "By price & occasion",
+      "url": "/collections/sets-combos",
+      "type": "HTTP",
+      "items": [
+       {
+        "id": "gid://shopify/MenuItem/834008940931",
+        "title": "Under £25",
+        "url": "/collections/gifts-under-25",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/835559981443",
+        "title": "Under £50",
+        "url": "/collections/gifts-under-50",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834008973699",
+        "title": "£25 to £50",
+        "url": "/collections/gifts-25-to-50",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834009006467",
+        "title": "Over £50",
+        "url": "/collections/gifts-over-50",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834009039235",
+        "title": "Diwali gifts",
+        "url": "/collections/diwali-gifts",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834009072003",
+        "title": "Ramadan & Eid gifts",
+        "url": "/collections/ramadan-eid-gifts",
+        "type": "HTTP"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "gid://shopify/MenuItem/834009104771",
+    "title": "Advent",
+    "url": "/pages/advent",
+    "type": "HTTP",
+    "items": []
+   },
+   {
+    "id": "gid://shopify/MenuItem/834009137539",
+    "title": "Brands",
+    "url": "/collections",
+    "type": "HTTP",
+    "items": [
+     {
+      "id": "gid://shopify/MenuItem/834009170307",
+      "title": "Skin Studio",
+      "url": "/collections",
+      "type": "HTTP",
+      "items": [
+       {
+        "id": "gid://shopify/MenuItem/834009203075",
+        "title": "Deyga · Official partner",
+        "url": "/collections/deyga",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834009235843",
+        "title": "Vilvah · Official partner",
+        "url": "/collections/vilvah",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834009268611",
+        "title": "Highborn London",
+        "url": "/collections/highborn-london",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834009301379",
+        "title": "Swansura Selection",
+        "url": "/collections/swansura-selection",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834009334147",
+        "title": "Shiseido",
+        "url": "/collections/shiseido",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834009366915",
+        "title": "Coach",
+        "url": "/collections/coach",
+        "type": "HTTP"
+       }
+      ]
+     },
+     {
+      "id": "gid://shopify/MenuItem/834009399683",
+      "title": "Scent Studio",
+      "url": "/collections",
+      "type": "HTTP",
+      "items": [
+       {
+        "id": "gid://shopify/MenuItem/834009432451",
+        "title": "anatomē",
+        "url": "/collections/anatome",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834009465219",
+        "title": "Tiziana Terenzi",
+        "url": "/collections/tiziana-terenzi",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834009497987",
+        "title": "Hemel",
+        "url": "/collections/hemel",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834009530755",
+        "title": "Fumeri",
+        "url": "/collections/fumeri",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834009563523",
+        "title": "Al Haramain",
+        "url": "/collections/al-haramain",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834009596291",
+        "title": "Signature D'orient",
+        "url": "/collections/signature-dorient",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834009629059",
+        "title": "Gucci",
+        "url": "/collections/gucci",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834009661827",
+        "title": "Jo Milano",
+        "url": "/collections/jo-milano",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834009694595",
+        "title": "Dunhill",
+        "url": "/collections/dunhill",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834009727363",
+        "title": "Dolce & Gabbana",
+        "url": "/collections/dolce-gabbana",
+        "type": "HTTP"
+       }
+      ]
+     },
+     {
+      "id": "gid://shopify/MenuItem/834009760131",
+      "title": "More houses",
+      "url": "/collections",
+      "type": "HTTP",
+      "items": [
+       {
+        "id": "gid://shopify/MenuItem/834009792899",
+        "title": "Bentley",
+        "url": "/collections/bentley",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834009825667",
+        "title": "The Woods Collection",
+        "url": "/collections/the-woods-collection",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834009858435",
+        "title": "Calvin Klein",
+        "url": "/collections/calvin-klein",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834009891203",
+        "title": "Elie Saab",
+        "url": "/collections/elie-saab",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834009923971",
+        "title": "Acqua di Parma",
+        "url": "/collections/acqua-di-parma",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834009956739",
+        "title": "Korloff",
+        "url": "/collections/korloff",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834009989507",
+        "title": "Guerlain",
+        "url": "/collections/guerlain",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834010022275",
+        "title": "Bvlgari",
+        "url": "/collections/bvlgari",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/835258843523",
+        "title": "Guess",
+        "url": "/collections/guess",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/835258876291",
+        "title": "Franck Olivier",
+        "url": "/collections/franck-olivier",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834010120579",
+        "title": "All brands A–Z",
+        "url": "/collections",
+        "type": "HTTP"
+       }
+      ]
+     },
+     {
+      "id": "gid://shopify/MenuItem/835258909059",
+      "title": "Arabian houses",
+      "url": "/collections/arabian-perfume",
+      "type": "HTTP",
+      "items": [
+       {
+        "id": "gid://shopify/MenuItem/835258941827",
+        "title": "Lattafa",
+        "url": "/collections/lattafa",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/835258974595",
+        "title": "Armaf",
+        "url": "/collections/armaf",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/835259007363",
+        "title": "Afnan",
+        "url": "/collections/afnan",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/835259040131",
+        "title": "Maison Alhambra",
+        "url": "/collections/maison-alhambra",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/835259072899",
+        "title": "Swiss Arabian",
+        "url": "/collections/swiss-arabian",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/835259105667",
+        "title": "Rasasi",
+        "url": "/collections/rasasi",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/835259138435",
+        "title": "Arabiyat Prestige",
+        "url": "/collections/arabiyat-prestige",
+        "type": "HTTP"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "gid://shopify/MenuItem/834010153347",
+    "title": "Shop all",
+    "url": "/collections/all",
+    "type": "HTTP",
+    "items": []
+   },
+   {
+    "id": "gid://shopify/MenuItem/834010186115",
+    "title": "Journal",
+    "url": "/blogs/journal",
+    "type": "HTTP",
+    "items": []
+   }
+  ],
+  "after": [
+   {
+    "id": "gid://shopify/MenuItem/834005434755",
+    "title": "Skincare",
+    "url": "/collections/skincare",
+    "type": "HTTP",
+    "items": [
+     {
+      "id": "gid://shopify/MenuItem/834005467523",
+      "title": "By type",
+      "url": "/collections/skincare",
+      "type": "HTTP",
+      "items": [
+       {
+        "id": "gid://shopify/MenuItem/834005500291",
+        "title": "Serums",
+        "url": "/collections/serum",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834005533059",
+        "title": "Moisturisers",
+        "url": "/collections/moisturizers-gels",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834005565827",
+        "title": "Masks",
+        "url": "/collections/face-mask-pack",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834005598595",
+        "title": "Toners",
+        "url": "/collections/toner",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834005631363",
+        "title": "Cleansers",
+        "url": "/collections/cleanser",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834005664131",
+        "title": "Kits & routines",
+        "url": "/collections/skincare-tools-kits",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834005696899",
+        "title": "Sun care",
+        "url": "/collections/sunscreen",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834005729667",
+        "title": "Lip care",
+        "url": "/collections/lip-balm",
+        "type": "HTTP"
+       }
+      ]
+     },
+     {
+      "id": "gid://shopify/MenuItem/834005762435",
+      "title": "By concern",
+      "url": "/collections/skincare",
+      "type": "HTTP",
+      "items": [
+       {
+        "id": "gid://shopify/MenuItem/834005795203",
+        "title": "Acne & oil control",
+        "url": "/collections/concern-acne",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834005827971",
+        "title": "Glow & even tone",
+        "url": "/collections/concern-glow",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834005860739",
+        "title": "Deep hydration",
+        "url": "/collections/concern-hydration",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834005893507",
+        "title": "Lip care",
+        "url": "/collections/concern-lips",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834005926275",
+        "title": "Sun care",
+        "url": "/collections/concern-sun",
+        "type": "HTTP"
+       }
+      ]
+     },
+     {
+      "id": "gid://shopify/MenuItem/834005959043",
+      "title": "Most searched",
+      "url": "/collections/skincare",
+      "type": "HTTP",
+      "items": [
+       {
+        "id": "gid://shopify/MenuItem/834005991811",
+        "title": "Moisturiser for dry skin",
+        "url": "/collections/moisturiser-for-dry-skin",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834006024579",
+        "title": "Face wash for oily skin",
+        "url": "/collections/face-wash-for-oily-skin",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834006057347",
+        "title": "Face wash for dry skin",
+        "url": "/collections/face-wash-for-dry-skin",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834006090115",
+        "title": "Toner for dry skin",
+        "url": "/collections/toner-for-dry-skin",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834006122883",
+        "title": "Lip balm for dry lips",
+        "url": "/collections/lip-balm-for-dry-lips",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834006155651",
+        "title": "Natural sunscreen",
+        "url": "/collections/natural-sunscreen",
+        "type": "HTTP"
+       }
+      ]
+     },
+     {
+      "id": "gid://shopify/MenuItem/834006188419",
+      "title": "Brands",
+      "url": "/collections/skincare",
+      "type": "HTTP",
+      "items": [
+       {
+        "id": "gid://shopify/MenuItem/834006221187",
+        "title": "Deyga",
+        "url": "/collections/deyga",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834006253955",
+        "title": "Vilvah",
+        "url": "/collections/vilvah",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834006286723",
+        "title": "Highborn London",
+        "url": "/collections/highborn-london",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834006319491",
+        "title": "Swansura Selection",
+        "url": "/collections/swansura-selection",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834006352259",
+        "title": "Shiseido",
+        "url": "/collections/shiseido",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834006385027",
+        "title": "Coach",
+        "url": "/collections/coach",
+        "type": "HTTP"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "gid://shopify/MenuItem/834006417795",
+    "title": "Haircare",
+    "url": "/collections/haircare",
+    "type": "HTTP",
+    "items": [
+     {
+      "id": "gid://shopify/MenuItem/834006450563",
+      "title": "By type",
+      "url": "/collections/haircare",
+      "type": "HTTP",
+      "items": [
+       {
+        "id": "gid://shopify/MenuItem/834006483331",
+        "title": "Hair oil",
+        "url": "/collections/hair-oil",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834006516099",
+        "title": "Kits & routines",
+        "url": "/collections/haircare-tools-kits",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834006548867",
+        "title": "Shampoo",
+        "url": "/collections/shampoo",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834006581635",
+        "title": "Moisturisers",
+        "url": "/collections/hair-styling-products",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834006614403",
+        "title": "Serums",
+        "url": "/collections/hair-serum-for-frizzy-hair",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834006647171",
+        "title": "Masks",
+        "url": "/collections/hair-mask",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834006679939",
+        "title": "Conditioner",
+        "url": "/collections/conditioner",
+        "type": "HTTP"
+       }
+      ]
+     },
+     {
+      "id": "gid://shopify/MenuItem/834006712707",
+      "title": "By concern",
+      "url": "/collections/haircare",
+      "type": "HTTP",
+      "items": [
+       {
+        "id": "gid://shopify/MenuItem/834006745475",
+        "title": "Hair fall",
+        "url": "/collections/concern-hairfall",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834006778243",
+        "title": "Dandruff",
+        "url": "/collections/concern-dandruff",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834006811011",
+        "title": "Deep hydration",
+        "url": "/collections/concern-hydration",
+        "type": "HTTP"
+       }
+      ]
+     },
+     {
+      "id": "gid://shopify/MenuItem/834006843779",
+      "title": "Most searched",
+      "url": "/collections/haircare",
+      "type": "HTTP",
+      "items": [
+       {
+        "id": "gid://shopify/MenuItem/834006876547",
+        "title": "Hair oil for dry hair",
+        "url": "/collections/hair-oil-for-dry-hair",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834006909315",
+        "title": "Hair mask for dry hair",
+        "url": "/collections/hair-mask-for-dry-hair",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834006942083",
+        "title": "Shampoo for dandruff",
+        "url": "/collections/shampoo-for-dandruff",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834006974851",
+        "title": "Hair serum for frizzy hair",
+        "url": "/collections/hair-serum-for-frizzy-hair",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834007007619",
+        "title": "Hair growth oil",
+        "url": "/collections/hair-growth-oil",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834007040387",
+        "title": "Shampoo for hair loss",
+        "url": "/collections/shampoo-for-hair-loss",
+        "type": "HTTP"
+       }
+      ]
+     },
+     {
+      "id": "gid://shopify/MenuItem/834007073155",
+      "title": "Brands",
+      "url": "/collections/haircare",
+      "type": "HTTP",
+      "items": [
+       {
+        "id": "gid://shopify/MenuItem/834007105923",
+        "title": "Deyga",
+        "url": "/collections/deyga",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834007138691",
+        "title": "Vilvah",
+        "url": "/collections/vilvah",
+        "type": "HTTP"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "gid://shopify/MenuItem/834007171459",
+    "title": "Bath & Body",
+    "url": "/collections/bodycare",
+    "type": "HTTP",
+    "items": []
+   },
+   {
+    "id": "gid://shopify/MenuItem/834007204227",
+    "title": "Fragrance",
+    "url": "/collections/fragrance",
+    "type": "HTTP",
+    "items": [
+     {
+      "id": "gid://shopify/MenuItem/834007236995",
+      "title": "For",
+      "url": "/collections/fragrance",
+      "type": "HTTP",
+      "items": [
+       {
+        "id": "gid://shopify/MenuItem/834007269763",
+        "title": "For her",
+        "url": "/collections/perfume-for-women",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834007302531",
+        "title": "For him",
+        "url": "/collections/perfume-for-men",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834007335299",
+        "title": "Unisex",
+        "url": "/collections/unisex-perfume",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834007368067",
+        "title": "Minis & sets",
+        "url": "/collections/perfume-gift-sets",
+        "type": "HTTP"
+       }
+      ]
+     },
+     {
+      "id": "gid://shopify/MenuItem/834007400835",
+      "title": "Scent family",
+      "url": "/collections/fragrance",
+      "type": "HTTP",
+      "items": [
+       {
+        "id": "gid://shopify/MenuItem/834007433603",
+        "title": "Oud",
+        "url": "/collections/scent-oud",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834007466371",
+        "title": "Amber",
+        "url": "/collections/scent-amber",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834007499139",
+        "title": "Floral",
+        "url": "/collections/scent-floral",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834007531907",
+        "title": "Woody",
+        "url": "/collections/scent-woody",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834007564675",
+        "title": "Fresh",
+        "url": "/collections/scent-fresh",
+        "type": "HTTP"
+       }
+      ]
+     },
+     {
+      "id": "gid://shopify/MenuItem/834007597443",
+      "title": "Houses",
+      "url": "/collections/fragrance",
+      "type": "HTTP",
+      "items": [
+       {
+        "id": "gid://shopify/MenuItem/834007630211",
+        "title": "anatomē",
+        "url": "/collections/anatome",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834007662979",
+        "title": "Tiziana Terenzi",
+        "url": "/collections/tiziana-terenzi",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834007695747",
+        "title": "Hemel",
+        "url": "/collections/hemel",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834007728515",
+        "title": "Fumeri",
+        "url": "/collections/fumeri",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834007761283",
+        "title": "Al Haramain",
+        "url": "/collections/al-haramain",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834007794051",
+        "title": "Signature D'orient",
+        "url": "/collections/signature-dorient",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834007826819",
+        "title": "Gucci",
+        "url": "/collections/gucci",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834007859587",
+        "title": "Jo Milano",
+        "url": "/collections/jo-milano",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834007892355",
+        "title": "Dunhill",
+        "url": "/collections/dunhill",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834007925123",
+        "title": "Dolce & Gabbana",
+        "url": "/collections/dolce-gabbana",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/835258777987",
+        "title": "Lattafa",
+        "url": "/collections/lattafa",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/835258810755",
+        "title": "Guess",
+        "url": "/collections/guess",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834007957891",
+        "title": "All brands A–Z",
+        "url": "/collections",
+        "type": "HTTP"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "gid://shopify/MenuItem/834007990659",
+    "title": "Routines",
+    "url": "/pages/rituals",
+    "type": "HTTP",
+    "items": [
+     {
+      "id": "gid://shopify/MenuItem/834008023427",
+      "title": "Skincare routines",
+      "url": "/pages/rituals",
+      "type": "HTTP",
+      "items": [
+       {
+        "id": "gid://shopify/MenuItem/834008056195",
+        "title": "Clear Skin Routine",
+        "url": "/pages/rituals",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834008088963",
+        "title": "Vitamin C Glow Routine",
+        "url": "/pages/rituals",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834008121731",
+        "title": "Deep Hydration Routine",
+        "url": "/pages/rituals",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834008154499",
+        "title": "Milk Glow Routine",
+        "url": "/pages/rituals",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834008187267",
+        "title": "Sensitive Skin Routine",
+        "url": "/pages/rituals",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834008220035",
+        "title": "Mature Skin Routine",
+        "url": "/pages/rituals",
+        "type": "HTTP"
+       }
+      ]
+     },
+     {
+      "id": "gid://shopify/MenuItem/834008252803",
+      "title": "Hair routines",
+      "url": "/pages/rituals",
+      "type": "HTTP",
+      "items": [
+       {
+        "id": "gid://shopify/MenuItem/834008285571",
+        "title": "Hair Care Routine",
+        "url": "/pages/rituals",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834008318339",
+        "title": "Smooth & Shine Routine",
+        "url": "/pages/rituals",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834008351107",
+        "title": "Calm Scalp Duo",
+        "url": "/pages/rituals",
+        "type": "HTTP"
+       }
+      ]
+     },
+     {
+      "id": "gid://shopify/MenuItem/834008383875",
+      "title": "Body & bath",
+      "url": "/pages/rituals",
+      "type": "HTTP",
+      "items": [
+       {
+        "id": "gid://shopify/MenuItem/834008416643",
+        "title": "Body Polish Ritual",
+        "url": "/pages/rituals",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834008449411",
+        "title": "Foot Spa at Home",
+        "url": "/pages/rituals",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834008482179",
+        "title": "Sleep Ritual",
+        "url": "/pages/rituals",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834008514947",
+        "title": "Lip Wardrobe",
+        "url": "/pages/rituals",
+        "type": "HTTP"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "gid://shopify/MenuItem/834008547715",
+    "title": "Gifts & Sets",
+    "url": "/collections/sets-combos",
+    "type": "HTTP",
+    "items": [
+     {
+      "id": "gid://shopify/MenuItem/834008580483",
+      "title": "Christmas 2026",
+      "url": "/collections/sets-combos",
+      "type": "HTTP",
+      "items": [
+       {
+        "id": "gid://shopify/MenuItem/834008613251",
+        "title": "Advent calendars",
+        "url": "/pages/advent",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834008646019",
+        "title": "Skin Studio Advent",
+        "url": "/pages/advent#skin",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834008678787",
+        "title": "Scent Studio Advent",
+        "url": "/pages/advent#scent",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834008711555",
+        "title": "Stocking fillers",
+        "url": "/collections/stocking-fillers",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/835559817603",
+        "title": "Christmas gifts",
+        "url": "/collections/christmas-gifts",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/835559850371",
+        "title": "Black Friday",
+        "url": "/collections/black-friday",
+        "type": "HTTP"
+       }
+      ]
+     },
+     {
+      "id": "gid://shopify/MenuItem/834008744323",
+      "title": "By recipient",
+      "url": "/collections/sets-combos",
+      "type": "HTTP",
+      "items": [
+       {
+        "id": "gid://shopify/MenuItem/834008777091",
+        "title": "Gifts for her",
+        "url": "/collections/gifts-for-her",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834008809859",
+        "title": "Gifts for him",
+        "url": "/collections/gifts-for-him",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/835559883139",
+        "title": "Perfume gift sets for her",
+        "url": "/collections/perfume-gift-sets-for-her",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/835559915907",
+        "title": "Aftershave gift sets for him",
+        "url": "/collections/aftershave-gift-sets-for-him",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/835559948675",
+        "title": "Skincare gift sets",
+        "url": "/collections/skincare-gift-sets",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834008842627",
+        "title": "Perfume gift sets",
+        "url": "/collections/perfume-gift-sets",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834008875395",
+        "title": "All gift sets",
+        "url": "/collections/sets-combos",
+        "type": "HTTP"
+       }
+      ]
+     },
+     {
+      "id": "gid://shopify/MenuItem/834008908163",
+      "title": "By price & occasion",
+      "url": "/collections/sets-combos",
+      "type": "HTTP",
+      "items": [
+       {
+        "title": "Valentine's Day gifts",
+        "url": "/collections/valentines-day-gifts",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834008940931",
+        "title": "Under £25",
+        "url": "/collections/gifts-under-25",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/835559981443",
+        "title": "Under £50",
+        "url": "/collections/gifts-under-50",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834008973699",
+        "title": "£25 to £50",
+        "url": "/collections/gifts-25-to-50",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834009006467",
+        "title": "Over £50",
+        "url": "/collections/gifts-over-50",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834009039235",
+        "title": "Diwali gifts",
+        "url": "/collections/diwali-gifts",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834009072003",
+        "title": "Ramadan & Eid gifts",
+        "url": "/collections/ramadan-eid-gifts",
+        "type": "HTTP"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "gid://shopify/MenuItem/834009104771",
+    "title": "Advent",
+    "url": "/pages/advent",
+    "type": "HTTP",
+    "items": []
+   },
+   {
+    "id": "gid://shopify/MenuItem/834009137539",
+    "title": "Brands",
+    "url": "/collections",
+    "type": "HTTP",
+    "items": [
+     {
+      "id": "gid://shopify/MenuItem/834009170307",
+      "title": "Skin Studio",
+      "url": "/collections",
+      "type": "HTTP",
+      "items": [
+       {
+        "id": "gid://shopify/MenuItem/834009203075",
+        "title": "Deyga · Official partner",
+        "url": "/collections/deyga",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834009235843",
+        "title": "Vilvah · Official partner",
+        "url": "/collections/vilvah",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834009268611",
+        "title": "Highborn London",
+        "url": "/collections/highborn-london",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834009301379",
+        "title": "Swansura Selection",
+        "url": "/collections/swansura-selection",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834009334147",
+        "title": "Shiseido",
+        "url": "/collections/shiseido",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834009366915",
+        "title": "Coach",
+        "url": "/collections/coach",
+        "type": "HTTP"
+       }
+      ]
+     },
+     {
+      "id": "gid://shopify/MenuItem/834009399683",
+      "title": "Scent Studio",
+      "url": "/collections",
+      "type": "HTTP",
+      "items": [
+       {
+        "id": "gid://shopify/MenuItem/834009432451",
+        "title": "anatomē",
+        "url": "/collections/anatome",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834009465219",
+        "title": "Tiziana Terenzi",
+        "url": "/collections/tiziana-terenzi",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834009497987",
+        "title": "Hemel",
+        "url": "/collections/hemel",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834009530755",
+        "title": "Fumeri",
+        "url": "/collections/fumeri",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834009563523",
+        "title": "Al Haramain",
+        "url": "/collections/al-haramain",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834009596291",
+        "title": "Signature D'orient",
+        "url": "/collections/signature-dorient",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834009629059",
+        "title": "Gucci",
+        "url": "/collections/gucci",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834009661827",
+        "title": "Jo Milano",
+        "url": "/collections/jo-milano",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834009694595",
+        "title": "Dunhill",
+        "url": "/collections/dunhill",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834009727363",
+        "title": "Dolce & Gabbana",
+        "url": "/collections/dolce-gabbana",
+        "type": "HTTP"
+       }
+      ]
+     },
+     {
+      "id": "gid://shopify/MenuItem/834009760131",
+      "title": "More houses",
+      "url": "/collections",
+      "type": "HTTP",
+      "items": [
+       {
+        "id": "gid://shopify/MenuItem/834009792899",
+        "title": "Bentley",
+        "url": "/collections/bentley",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834009825667",
+        "title": "The Woods Collection",
+        "url": "/collections/the-woods-collection",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834009858435",
+        "title": "Calvin Klein",
+        "url": "/collections/calvin-klein",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834009891203",
+        "title": "Elie Saab",
+        "url": "/collections/elie-saab",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834009923971",
+        "title": "Acqua di Parma",
+        "url": "/collections/acqua-di-parma",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834009956739",
+        "title": "Korloff",
+        "url": "/collections/korloff",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834009989507",
+        "title": "Guerlain",
+        "url": "/collections/guerlain",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834010022275",
+        "title": "Bvlgari",
+        "url": "/collections/bvlgari",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/835258843523",
+        "title": "Guess",
+        "url": "/collections/guess",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/835258876291",
+        "title": "Franck Olivier",
+        "url": "/collections/franck-olivier",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834010120579",
+        "title": "All brands A–Z",
+        "url": "/collections",
+        "type": "HTTP"
+       }
+      ]
+     },
+     {
+      "id": "gid://shopify/MenuItem/835258909059",
+      "title": "Arabian houses",
+      "url": "/collections/arabian-perfume",
+      "type": "HTTP",
+      "items": [
+       {
+        "id": "gid://shopify/MenuItem/835258941827",
+        "title": "Lattafa",
+        "url": "/collections/lattafa",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/835258974595",
+        "title": "Armaf",
+        "url": "/collections/armaf",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/835259007363",
+        "title": "Afnan",
+        "url": "/collections/afnan",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/835259040131",
+        "title": "Maison Alhambra",
+        "url": "/collections/maison-alhambra",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/835259072899",
+        "title": "Swiss Arabian",
+        "url": "/collections/swiss-arabian",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/835259105667",
+        "title": "Rasasi",
+        "url": "/collections/rasasi",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/835259138435",
+        "title": "Arabiyat Prestige",
+        "url": "/collections/arabiyat-prestige",
+        "type": "HTTP"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "gid://shopify/MenuItem/834010153347",
+    "title": "Shop all",
+    "url": "/collections/all",
+    "type": "HTTP",
+    "items": []
+   },
+   {
+    "id": "gid://shopify/MenuItem/834010186115",
+    "title": "Journal",
+    "url": "/blogs/journal",
+    "type": "HTTP",
+    "items": []
+   }
+  ]
+ },
+ "sw-drawer": {
+  "id": "gid://shopify/Menu/333160219011",
+  "title": "sw-drawer",
+  "before": [
+   {
+    "id": "gid://shopify/MenuItem/834003730819",
+    "title": "Skincare",
+    "url": "/collections/skincare",
+    "type": "HTTP",
+    "items": [
+     {
+      "id": "gid://shopify/MenuItem/834003763587",
+      "title": "By concern",
+      "url": "/collections/skincare",
+      "type": "HTTP",
+      "items": [
+       {
+        "id": "gid://shopify/MenuItem/834003796355",
+        "title": "Acne & oil control",
+        "url": "/collections/concern-acne",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834003829123",
+        "title": "Glow & even tone",
+        "url": "/collections/concern-glow",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834003861891",
+        "title": "Deep hydration",
+        "url": "/collections/concern-hydration",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834003894659",
+        "title": "Lip care",
+        "url": "/collections/concern-lips",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834003927427",
+        "title": "Sun care",
+        "url": "/collections/concern-sun",
+        "type": "HTTP"
+       }
+      ]
+     },
+     {
+      "id": "gid://shopify/MenuItem/834003960195",
+      "title": "Most searched",
+      "url": "/collections/skincare",
+      "type": "HTTP",
+      "items": [
+       {
+        "id": "gid://shopify/MenuItem/834003992963",
+        "title": "Moisturiser for dry skin",
+        "url": "/collections/moisturiser-for-dry-skin",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834004025731",
+        "title": "Face wash for oily skin",
+        "url": "/collections/face-wash-for-oily-skin",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834004058499",
+        "title": "Face wash for dry skin",
+        "url": "/collections/face-wash-for-dry-skin",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834004091267",
+        "title": "Natural sunscreen",
+        "url": "/collections/natural-sunscreen",
+        "type": "HTTP"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "gid://shopify/MenuItem/834004124035",
+    "title": "Haircare",
+    "url": "/collections/haircare",
+    "type": "HTTP",
+    "items": [
+     {
+      "id": "gid://shopify/MenuItem/834004156803",
+      "title": "By concern",
+      "url": "/collections/haircare",
+      "type": "HTTP",
+      "items": [
+       {
+        "id": "gid://shopify/MenuItem/834004189571",
+        "title": "Hair fall",
+        "url": "/collections/concern-hairfall",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834004222339",
+        "title": "Dandruff",
+        "url": "/collections/concern-dandruff",
+        "type": "HTTP"
+       }
+      ]
+     },
+     {
+      "id": "gid://shopify/MenuItem/834004255107",
+      "title": "Most searched",
+      "url": "/collections/haircare",
+      "type": "HTTP",
+      "items": [
+       {
+        "id": "gid://shopify/MenuItem/834004287875",
+        "title": "Hair oil for dry hair",
+        "url": "/collections/hair-oil-for-dry-hair",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834004320643",
+        "title": "Hair growth oil",
+        "url": "/collections/hair-growth-oil",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834004353411",
+        "title": "Shampoo for dandruff",
+        "url": "/collections/shampoo-for-dandruff",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834004386179",
+        "title": "Shampoo for hair loss",
+        "url": "/collections/shampoo-for-hair-loss",
+        "type": "HTTP"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "gid://shopify/MenuItem/834004418947",
+    "title": "Bath & Body",
+    "url": "/collections/bodycare",
+    "type": "HTTP",
+    "items": []
+   },
+   {
+    "id": "gid://shopify/MenuItem/834004451715",
+    "title": "Fragrance",
+    "url": "/collections/fragrance",
+    "type": "HTTP",
+    "items": [
+     {
+      "id": "gid://shopify/MenuItem/834004484483",
+      "title": "Scent family",
+      "url": "/collections/fragrance",
+      "type": "HTTP",
+      "items": [
+       {
+        "id": "gid://shopify/MenuItem/834004517251",
+        "title": "Oud",
+        "url": "/collections/scent-oud",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834004550019",
+        "title": "Amber",
+        "url": "/collections/scent-amber",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834004582787",
+        "title": "Floral",
+        "url": "/collections/scent-floral",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834004615555",
+        "title": "Woody",
+        "url": "/collections/scent-woody",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834004648323",
+        "title": "Fresh",
+        "url": "/collections/scent-fresh",
+        "type": "HTTP"
+       }
+      ]
+     },
+     {
+      "id": "gid://shopify/MenuItem/834004681091",
+      "title": "Houses",
+      "url": "/collections/fragrance",
+      "type": "HTTP",
+      "items": [
+       {
+        "id": "gid://shopify/MenuItem/834004713859",
+        "title": "anatomē",
+        "url": "/collections/anatome",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834004746627",
+        "title": "Tiziana Terenzi",
+        "url": "/collections/tiziana-terenzi",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834004779395",
+        "title": "Hemel",
+        "url": "/collections/hemel",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834004812163",
+        "title": "Fumeri",
+        "url": "/collections/fumeri",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834004844931",
+        "title": "Al Haramain",
+        "url": "/collections/al-haramain",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834004877699",
+        "title": "Signature D'orient",
+        "url": "/collections/signature-dorient",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/835257500035",
+        "title": "Lattafa",
+        "url": "/collections/lattafa",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/835257532803",
+        "title": "Armaf",
+        "url": "/collections/armaf",
+        "type": "HTTP"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "gid://shopify/MenuItem/834004910467",
+    "title": "Routines",
+    "url": "/pages/rituals",
+    "type": "HTTP",
+    "items": []
+   },
+   {
+    "id": "gid://shopify/MenuItem/834004943235",
+    "title": "Offers",
+    "url": "/pages/offers",
+    "type": "HTTP",
+    "items": []
+   },
+   {
+    "id": "gid://shopify/MenuItem/834004976003",
+    "title": "Gifts & Sets",
+    "url": "/collections/sets-combos",
+    "type": "HTTP",
+    "items": [
+     {
+      "id": "gid://shopify/MenuItem/834005008771",
+      "title": "Christmas 2026",
+      "url": "/collections/sets-combos",
+      "type": "HTTP",
+      "items": [
+       {
+        "id": "gid://shopify/MenuItem/834005041539",
+        "title": "Advent calendars",
+        "url": "/pages/advent",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834005074307",
+        "title": "Stocking fillers",
+        "url": "/collections/stocking-fillers",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/835559555459",
+        "title": "Christmas gifts",
+        "url": "/collections/christmas-gifts",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/835559588227",
+        "title": "Black Friday",
+        "url": "/collections/black-friday",
+        "type": "HTTP"
+       }
+      ]
+     },
+     {
+      "id": "gid://shopify/MenuItem/834005107075",
+      "title": "By recipient & price",
+      "url": "/collections/sets-combos",
+      "type": "HTTP",
+      "items": [
+       {
+        "id": "gid://shopify/MenuItem/834005139843",
+        "title": "Gifts for her",
+        "url": "/collections/gifts-for-her",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834005172611",
+        "title": "Gifts for him",
+        "url": "/collections/gifts-for-him",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/835559620995",
+        "title": "Perfume gift sets for her",
+        "url": "/collections/perfume-gift-sets-for-her",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/835559653763",
+        "title": "Aftershave gift sets for him",
+        "url": "/collections/aftershave-gift-sets-for-him",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/835559686531",
+        "title": "Skincare gift sets",
+        "url": "/collections/skincare-gift-sets",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834005205379",
+        "title": "Gifts under £25",
+        "url": "/collections/gifts-under-25",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/835559719299",
+        "title": "Gifts under £50",
+        "url": "/collections/gifts-under-50",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834005238147",
+        "title": "Gifts £25 to £50",
+        "url": "/collections/gifts-25-to-50",
+        "type": "HTTP"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "gid://shopify/MenuItem/834005270915",
+    "title": "Advent calendars",
+    "url": "/pages/advent",
+    "type": "HTTP",
+    "items": []
+   },
+   {
+    "id": "gid://shopify/MenuItem/834005303683",
+    "title": "Brands A–Z",
+    "url": "/collections",
+    "type": "HTTP",
+    "items": []
+   },
+   {
+    "id": "gid://shopify/MenuItem/834005336451",
+    "title": "Journal",
+    "url": "/blogs/journal",
+    "type": "HTTP",
+    "items": []
+   }
+  ],
+  "after": [
+   {
+    "id": "gid://shopify/MenuItem/834003730819",
+    "title": "Skincare",
+    "url": "/collections/skincare",
+    "type": "HTTP",
+    "items": [
+     {
+      "id": "gid://shopify/MenuItem/834003763587",
+      "title": "By concern",
+      "url": "/collections/skincare",
+      "type": "HTTP",
+      "items": [
+       {
+        "id": "gid://shopify/MenuItem/834003796355",
+        "title": "Acne & oil control",
+        "url": "/collections/concern-acne",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834003829123",
+        "title": "Glow & even tone",
+        "url": "/collections/concern-glow",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834003861891",
+        "title": "Deep hydration",
+        "url": "/collections/concern-hydration",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834003894659",
+        "title": "Lip care",
+        "url": "/collections/concern-lips",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834003927427",
+        "title": "Sun care",
+        "url": "/collections/concern-sun",
+        "type": "HTTP"
+       }
+      ]
+     },
+     {
+      "id": "gid://shopify/MenuItem/834003960195",
+      "title": "Most searched",
+      "url": "/collections/skincare",
+      "type": "HTTP",
+      "items": [
+       {
+        "id": "gid://shopify/MenuItem/834003992963",
+        "title": "Moisturiser for dry skin",
+        "url": "/collections/moisturiser-for-dry-skin",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834004025731",
+        "title": "Face wash for oily skin",
+        "url": "/collections/face-wash-for-oily-skin",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834004058499",
+        "title": "Face wash for dry skin",
+        "url": "/collections/face-wash-for-dry-skin",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834004091267",
+        "title": "Natural sunscreen",
+        "url": "/collections/natural-sunscreen",
+        "type": "HTTP"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "gid://shopify/MenuItem/834004124035",
+    "title": "Haircare",
+    "url": "/collections/haircare",
+    "type": "HTTP",
+    "items": [
+     {
+      "id": "gid://shopify/MenuItem/834004156803",
+      "title": "By concern",
+      "url": "/collections/haircare",
+      "type": "HTTP",
+      "items": [
+       {
+        "id": "gid://shopify/MenuItem/834004189571",
+        "title": "Hair fall",
+        "url": "/collections/concern-hairfall",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834004222339",
+        "title": "Dandruff",
+        "url": "/collections/concern-dandruff",
+        "type": "HTTP"
+       }
+      ]
+     },
+     {
+      "id": "gid://shopify/MenuItem/834004255107",
+      "title": "Most searched",
+      "url": "/collections/haircare",
+      "type": "HTTP",
+      "items": [
+       {
+        "id": "gid://shopify/MenuItem/834004287875",
+        "title": "Hair oil for dry hair",
+        "url": "/collections/hair-oil-for-dry-hair",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834004320643",
+        "title": "Hair growth oil",
+        "url": "/collections/hair-growth-oil",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834004353411",
+        "title": "Shampoo for dandruff",
+        "url": "/collections/shampoo-for-dandruff",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834004386179",
+        "title": "Shampoo for hair loss",
+        "url": "/collections/shampoo-for-hair-loss",
+        "type": "HTTP"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "gid://shopify/MenuItem/834004418947",
+    "title": "Bath & Body",
+    "url": "/collections/bodycare",
+    "type": "HTTP",
+    "items": []
+   },
+   {
+    "id": "gid://shopify/MenuItem/834004451715",
+    "title": "Fragrance",
+    "url": "/collections/fragrance",
+    "type": "HTTP",
+    "items": [
+     {
+      "id": "gid://shopify/MenuItem/834004484483",
+      "title": "Scent family",
+      "url": "/collections/fragrance",
+      "type": "HTTP",
+      "items": [
+       {
+        "id": "gid://shopify/MenuItem/834004517251",
+        "title": "Oud",
+        "url": "/collections/scent-oud",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834004550019",
+        "title": "Amber",
+        "url": "/collections/scent-amber",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834004582787",
+        "title": "Floral",
+        "url": "/collections/scent-floral",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834004615555",
+        "title": "Woody",
+        "url": "/collections/scent-woody",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834004648323",
+        "title": "Fresh",
+        "url": "/collections/scent-fresh",
+        "type": "HTTP"
+       }
+      ]
+     },
+     {
+      "id": "gid://shopify/MenuItem/834004681091",
+      "title": "Houses",
+      "url": "/collections/fragrance",
+      "type": "HTTP",
+      "items": [
+       {
+        "id": "gid://shopify/MenuItem/834004713859",
+        "title": "anatomē",
+        "url": "/collections/anatome",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834004746627",
+        "title": "Tiziana Terenzi",
+        "url": "/collections/tiziana-terenzi",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834004779395",
+        "title": "Hemel",
+        "url": "/collections/hemel",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834004812163",
+        "title": "Fumeri",
+        "url": "/collections/fumeri",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834004844931",
+        "title": "Al Haramain",
+        "url": "/collections/al-haramain",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834004877699",
+        "title": "Signature D'orient",
+        "url": "/collections/signature-dorient",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/835257500035",
+        "title": "Lattafa",
+        "url": "/collections/lattafa",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/835257532803",
+        "title": "Armaf",
+        "url": "/collections/armaf",
+        "type": "HTTP"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "gid://shopify/MenuItem/834004910467",
+    "title": "Routines",
+    "url": "/pages/rituals",
+    "type": "HTTP",
+    "items": []
+   },
+   {
+    "id": "gid://shopify/MenuItem/834004943235",
+    "title": "Offers",
+    "url": "/pages/offers",
+    "type": "HTTP",
+    "items": []
+   },
+   {
+    "id": "gid://shopify/MenuItem/834004976003",
+    "title": "Gifts & Sets",
+    "url": "/collections/sets-combos",
+    "type": "HTTP",
+    "items": [
+     {
+      "id": "gid://shopify/MenuItem/834005008771",
+      "title": "Christmas 2026",
+      "url": "/collections/sets-combos",
+      "type": "HTTP",
+      "items": [
+       {
+        "id": "gid://shopify/MenuItem/834005041539",
+        "title": "Advent calendars",
+        "url": "/pages/advent",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834005074307",
+        "title": "Stocking fillers",
+        "url": "/collections/stocking-fillers",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/835559555459",
+        "title": "Christmas gifts",
+        "url": "/collections/christmas-gifts",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/835559588227",
+        "title": "Black Friday",
+        "url": "/collections/black-friday",
+        "type": "HTTP"
+       }
+      ]
+     },
+     {
+      "id": "gid://shopify/MenuItem/834005107075",
+      "title": "By recipient & price",
+      "url": "/collections/sets-combos",
+      "type": "HTTP",
+      "items": [
+       {
+        "id": "gid://shopify/MenuItem/834005139843",
+        "title": "Gifts for her",
+        "url": "/collections/gifts-for-her",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834005172611",
+        "title": "Gifts for him",
+        "url": "/collections/gifts-for-him",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/835559620995",
+        "title": "Perfume gift sets for her",
+        "url": "/collections/perfume-gift-sets-for-her",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/835559653763",
+        "title": "Aftershave gift sets for him",
+        "url": "/collections/aftershave-gift-sets-for-him",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/835559686531",
+        "title": "Skincare gift sets",
+        "url": "/collections/skincare-gift-sets",
+        "type": "HTTP"
+       },
+       {
+        "title": "Valentine's Day gifts",
+        "url": "/collections/valentines-day-gifts",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834005205379",
+        "title": "Gifts under £25",
+        "url": "/collections/gifts-under-25",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/835559719299",
+        "title": "Gifts under £50",
+        "url": "/collections/gifts-under-50",
+        "type": "HTTP"
+       },
+       {
+        "id": "gid://shopify/MenuItem/834005238147",
+        "title": "Gifts £25 to £50",
+        "url": "/collections/gifts-25-to-50",
+        "type": "HTTP"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "gid://shopify/MenuItem/834005270915",
+    "title": "Advent calendars",
+    "url": "/pages/advent",
+    "type": "HTTP",
+    "items": []
+   },
+   {
+    "id": "gid://shopify/MenuItem/834005303683",
+    "title": "Brands A–Z",
+    "url": "/collections",
+    "type": "HTTP",
+    "items": []
+   },
+   {
+    "id": "gid://shopify/MenuItem/834005336451",
+    "title": "Journal",
+    "url": "/blogs/journal",
+    "type": "HTTP",
+    "items": []
+   }
+  ]
+ }
+}
