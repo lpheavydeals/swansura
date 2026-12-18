@@ -1,0 +1,14 @@
+{%- comment -%}
+  'From the Journal' box on product pages (user, 18 Dec 2026): links to up to 3 Journal guides that feature or link this
+  product. custom.guides = JSON list of article handles in blog 'journal', best first (built from the live articles by
+  tools/shopify/product_guides_2026-12-18.py). A guide is shown only while it is published.
+  Usage: {% render 'sw-p-guides', product: product %}
+{%- endcomment -%}
+{%- assign guides = product.metafields.custom.guides.value -%}
+{%- if guides.size > 0 -%}
+  {%- capture glinks -%}{%- for gh in guides limit: 3 -%}{%- assign ga_key = 'journal/' | append: gh -%}{%- assign ga = articles[ga_key] -%}{%- if ga.title != blank -%}<li><a href="{{ ga.url }}">{{ ga.title | escape }}</a></li>{%- endif -%}{%- endfor -%}{%- endcapture -%}
+  {%- if glinks != blank -%}
+  <style>.swp .pguides{margin:18px 0 6px;padding:14px 16px;border:1px solid var(--line);border-left:3px solid var(--brass);border-radius:12px;background:#fff}.swp .pguides .eyebrow{display:block;margin-bottom:6px}.swp .pguides ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}.swp .pguides a{color:var(--emerald);font-size:14px;line-height:1.45;text-decoration:underline;text-underline-offset:3px;display:inline-block;padding:2px 0}</style>
+  <aside class="pguides" aria-label="From the Journal"><span class="eyebrow">From the Journal</span><ul>{{ glinks }}</ul></aside>
+  {%- endif -%}
+{%- endif -%}

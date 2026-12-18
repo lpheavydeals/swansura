@@ -522,22 +522,65 @@
       list.slice(0, shown).forEach(p => { p.el.hidden = false; pool.appendChild(p.el); });
       const res = $('#results'); res.querySelector('.more')?.remove(); res.querySelector('.none')?.remove();
       if (!list.length) res.insertAdjacentHTML('beforeend', '<p class="none" style="color:var(--ink-2);padding:40px 0">No products match these filters.</p>');
-      else if (list.length > shown) res.insertAdjacentHTML('beforeend', `<div class="more"><span>Showing ${shown} of ${list.length}</span><button class="btn" id="loadMore">Load more</button></div>`);
-      $('#count').textContent = list.length; syncHearts();
+      // until the full cards arrive (18 Dec 2026) the unfiltered count is the collection total, so Load more stays
+      const ln = (!cardsIn && total > all.length && list.length === all.length) ? total : list.length;
+      if (list.length && ln > shown) res.insertAdjacentHTML('beforeend', `<div class="more"><span>Showing ${Math.min(shown, list.length)} of ${ln}</span><button class="btn" id="loadMore">Load more</button></div>`);
+      $('#count').textContent = ln; syncHearts();
     }
-    root.addEventListener('change', e => { if (e.target.closest('#filters') || e.target.id === 'sort') apply(true); });
+    root.addEventListener('change', e => { if (e.target.closest('#filters') || e.target.id === 'sort') Promise.resolve(loadAll()).then(() => apply(true)); });
     document.addEventListener('click', e => {
-      const chip = e.target.closest('[data-chip]'); if (chip) { $$('#filters input[data-f="sub"]').forEach(i => { i.checked = chip.dataset.chip !== '' && i.value === chip.dataset.chip; }); apply(true); return; }
+      const chip = e.target.closest('[data-chip]'); if (chip) { Promise.resolve(loadAll()).then(() => { $$('#filters input[data-f="sub"]').forEach(i => { i.checked = chip.dataset.chip !== '' && i.value === chip.dataset.chip; }); apply(true); }); return; }
       const unf = e.target.closest('[data-unf]'); if (unf) { const [f, v] = unf.dataset.unf.split('|'); $$('#filters input:checked').forEach(i => { if (f === '*' || (i.dataset.f === f && i.value === v)) i.checked = false; }); apply(true); return; }
       const sa = e.target.closest('[data-showall]'); if (sa) { const o = sa.previousElementSibling; const open = o.classList.toggle('all'); if (open) sa.dataset.label = sa.dataset.label || sa.textContent; sa.textContent = open ? 'Show fewer' : sa.dataset.label; return; }
-      if (e.target.closest('#loadMore')) { shown += PAGE; apply(false); return; }
+      if (e.target.closest('#loadMore')) { e.target.closest('#loadMore').disabled = true; Promise.resolve(loadAll()).then(() => { shown += PAGE; apply(false); }); return; }
       if (e.target.closest('#ftoggle')) $('#filters').classList.toggle('open');
     });
-    collect(); build(); apply(true);
-    const pages = +root.dataset.pages || 1;
-    if (pages > 1) (async () => { for (let n = 2; n <= pages; n++) { const html = await (await fetch(`${root.dataset.url}?page=${n}&section_id=${root.dataset.section}`)).text();
-      const d = new DOMParser().parseFromString(html, 'text/html'); $$('#sw-pool article.p-card', d).forEach(a => { a.hidden = true; pool.appendChild(document.importNode(a, true)); }); }
-      collect(); build(); apply(false); })();
+    /* speed (20 Nov 2026): the page HTML holds only the first 24 cards. Cards already on the page are kept (no image
+       reload) and put in the full order when the rest arrive.
+       speed (18 Dec 2026): after load only a small data file is fetched (?view=facets, templates/collection.facets.liquid:
+       the filter values of every product, ~100 bytes each) to build the filter column and type chips. The full cards
+       (?view=cards, ~0.5 MB a page, was fetched on every visit ~1 s after load) now load only when the shopper filters,
+       sorts, picks a type, opens the filters or presses Load more, all pages at once. Ticked filters survive the
+       rebuild that follows. */
+    const total = +root.dataset.total || 0;
+    let full = null, cardsIn = false;
+    const pages = () => Array.from({ length: Math.max(1, Math.ceil(total / 250)) }, (_, n) => n + 1);
+    const ticked = () => $$('#filters input:checked').map(i => i.dataset.f + '|' + i.value);
+    const retick = on => { if (on.length) $$('#filters input').forEach(i => { if (on.includes(i.dataset.f + '|' + i.value)) i.checked = true; }); };
+    const loadAll = () => full || (total <= all.length ? Promise.resolve() : null) || (full = (async () => {
+      const docs = await Promise.all(pages().map(n => fetch(`${root.dataset.url}?view=cards&page=${n}`, { credentials: 'same-origin' }).then(r => r.text())));
+      const got = [];
+      docs.forEach(html => { const d = new DOMParser().parseFromString(html, 'text/html'); got.push(...$$('#sw-all article.p-card', d)); });
+      if (!got.length) return;
+      const key = a => (a.querySelector('a.p-media') || {}).getAttribute ? a.querySelector('a.p-media').getAttribute('href') : '';
+      const have = new Map($$('article.p-card', pool).map(el => [key(el), el]));
+      const frag = document.createDocumentFragment();
+      got.forEach(a => { const k = key(a), el = have.get(k); if (el) { have.delete(k); frag.appendChild(el); } else { a.hidden = true; frag.appendChild(document.importNode(a, true)); } });
+      have.forEach(el => frag.appendChild(el));
+      const on = ticked();
+      pool.appendChild(frag); cardsIn = true; collect(); build(); retick(on); apply(false);
+    })().catch(() => { full = null; }));
+    const loadFacets = async () => {
+      try {
+        const parts = await Promise.all(pages().map(n => fetch(`${root.dataset.url}?view=facets&page=${n}`, { credentials: 'same-origin' })
+          .then(r => r.ok ? r.text() : '[]').then(t => { const a = t.indexOf('['), b = t.lastIndexOf(']'); return a < 0 ? [] : JSON.parse(t.slice(a, b + 1)); })));
+        const rows = parts.flat();
+        if (cardsIn || !rows.length) return;
+        const cur = all, on = ticked();
+        all = rows.map((d, i) => ({ el: null, i, t: d.t || 'More', b: d.b, c: split(d.c), s: split(d.s), g: split(d.g), f: d.f, w: d.w, p: 0, ok: true, n: '', r: 9999 }));
+        build(); all = cur; retick(on);
+      } catch (e) {}
+    };
+    collect();
+    const need = total > all.length;
+    if (need) {
+      root.addEventListener('click', e => { if (!full && e.target.closest('#filters,#sort,#ftoggle,.typechips,#loadMore')) loadAll(); }, true);
+      if (!brandMode) {
+        const go = () => setTimeout(() => ('requestIdleCallback' in window ? requestIdleCallback(loadFacets, { timeout: 2000 }) : loadFacets()), 300);
+        if (document.readyState === 'complete') go(); else addEventListener('load', go, { once: true });
+      }
+    } else build();
+    apply(true);
   })();
 
   /* ---------- product page (productPage() handlers) ---------- */

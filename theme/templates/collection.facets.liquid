@@ -1,0 +1,9 @@
+{%- layout none -%}
+{%- comment -%}
+  Filter values of every product of a collection as one small JSON array, for the listing script (sw-proto.js):
+  /collections/<handle>?view=facets (&page=2 …, 250 a page). It builds the filter column and type chips from this
+  instead of downloading every full card (?view=cards, about 0.5 MB a page) right after load (speed, 18 Dec 2026).
+  Not linked anywhere. Keys as the card data attributes in snippets/sw-p-card.liquid: t type, b brand, c concerns,
+  s skin/hair types, g ingredients, f scent family, w for (lists joined with |).
+{%- endcomment -%}
+{%- paginate collection.products by 250 -%}[{%- for p in collection.products -%}{%- assign sw = p.metafields.custom.sw.value -%}{"t":{{ sw.t | default: '' | json }},"b":{{ p.vendor | json }},"c":{{ sw.c | join: '|' | json }},"s":{{ sw.s | join: '|' | json }},"g":{{ sw.g | join: '|' | json }},"f":{{ sw.f | default: '' | json }},"w":{{ sw.w | default: '' | json }}}{%- unless forloop.last -%},{%- endunless -%}{%- endfor -%}]{%- endpaginate -%}
